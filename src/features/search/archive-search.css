@@ -1,0 +1,28 @@
+.archive-search {
+  width: min(680px, calc(100% - 28px));
+  height: fit-content;
+  max-height: calc(100dvh - 32px);
+  padding: clamp(12px, 2.4vw, 24px);
+  background: radial-gradient(ellipse at 0 0, rgba(var(--accent-rgb), .12), transparent 55%), var(--panel);
+}
+.archive-search-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.archive-search-heading h2 { display: flex; align-items: center; gap: 9px; font-size: clamp(1.1rem, 3vw, 1.6rem); }
+.archive-search-heading h2 .icon { color: var(--accent); }
+.archive-search-categories { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 11px; }
+.search-category { min-height: 39px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); color: var(--body); font-size: .8rem; font-weight: 700; }
+.search-category[aria-pressed='true'] { border-color: rgba(var(--accent-rgb), .55); background: rgba(var(--accent-rgb), .12); color: var(--accent); }
+.archive-search-count { margin: 13px 0 7px; color: var(--muted); font-size: .83rem; }
+.archive-search-results ul { display: grid; gap: 5px; margin: 0; padding: 0; list-style: none; }
+.archive-search-result { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 8px; width: 100%; min-height: 58px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--background); text-align: left; }
+.archive-search-result strong, .archive-search-result small { display: block; line-height: 1.45; }
+.archive-search-result small { margin-top: 2px; color: var(--muted); font-size: .73rem; overflow-wrap: anywhere; }
+.search-result-type { color: var(--muted); font-size: .72rem; }
+.search-result-icon { display: grid; place-items: center; width: 32px; aspect-ratio: 1; border-radius: 8px; color: var(--accent); background: rgba(var(--accent-rgb), .1); }
+.archive-search-result > .icon { color: var(--accent); }
+@media (hover: hover) {
+  .search-category:hover, .archive-search-result:hover { border-color: var(--accent); }
+}
+@media (max-width: 460px) {
+  .archive-search-result { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .search-result-type { display: none; }
+}
