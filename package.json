@@ -1,0 +1,1 @@
+{"name":"mcu-chronicle","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview","validate":"node scripts/validate.mjs","images":"node scripts/enrich-images.mjs"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0"},"devDependencies":{"vite":"^6.3.0"}}

@@ -1,0 +1,888 @@
+{
+  "tony": {
+    "url": "https://www.looper.com/img/gallery/every-robert-downey-jr-mcu-movie-ranked/marvels-man-1559170960.jpg",
+    "source": "https://www.looper.com/154095/every-robert-downey-jr-mcu-movie-ranked/",
+    "credit": "Looper"
+  },
+  "steve": {
+    "url": "https://content.internetvideoarchive.com/content/hdphotos/11584/011584/011584_960x720_139747_174.jpg",
+    "source": "https://www.tvguide.com/videos/captain-america-the-first-avenger/2030031441/captain-america-the-first-avenger-kenneth-choi-on-hugo-weaving-as-red-skull/3626717/",
+    "credit": "TV Guide"
+  },
+  "thor": {
+    "url": "https://www.looper.com/img/gallery/the-disgusting-scene-cut-from-thor-ragnarok/intro-1510443331.jpg",
+    "source": "https://www.looper.com/95352/disgusting-scene-cut-thor-ragnarok-noodle-worm/",
+    "credit": "Looper"
+  },
+  "bruce": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/g_thorragnarok_11_7b0fa74b.jpeg?region=0%2C0%2C1200%2C560",
+    "source": "https://movies.disney.com/thor-ragnarok",
+    "credit": "Disney Movies",
+    "alternate": {
+      "url": "https://townsquare.media/site/442/files/2015/02/Avengers-Age-of-Ultron-Hulk.jpg?format=natural&q=75&w=1200",
+      "source": "https://screencrush.com/mark-ruffalo-hulk-cut-from-captain-america-civil-war/",
+      "credit": "ScreenCrush"
+    }
+  },
+  "natasha": {
+    "url": "https://www.looper.com/img/gallery/black-widows-rotten-tomatoes-score-has-people-talking/intro-1625961009.jpg",
+    "source": "https://www.looper.com/458002/black-widows-rotten-tomatoes-score-has-people-talking/",
+    "credit": "Looper"
+  },
+  "clint": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/SNzXtrCGqUwHmPtno6pGxM.jpg",
+    "source": "https://www.gamesradar.com/entertainment/marvel-tv-shows/after-reportedly-turning-it-down-jeremy-renner-says-hes-sure-well-end-up-doing-hawkeye-season-2-my-bodys-getting-ready/",
+    "credit": "GamesRadar+"
+  },
+  "loki": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/dtc4720-204-comp-trx-v0004-1142-r-654b968aeb5d6.jpg?crop=0.8092592592592592xw%3A1xh%3B0.0449xw%2C0",
+    "source": "https://www.esquire.com/entertainment/tv/a45778156/loki-season-3-cast-release-date-spoilers/",
+    "credit": "Esquire"
+  },
+  "thanos": {
+    "url": "https://i.insider.com/5ae345fe19ee8674278b45b3?format=jpeg&width=788",
+    "source": "https://www.businessinsider.com/avengers-infinity-war-is-marvel-empire-strikes-back-because-of-thanos-2018-4",
+    "credit": "Business Insider"
+  },
+  "wanda": {
+    "url": "https://www.looper.com/img/gallery/every-comics-accurate-costume-weve-seen-in-the-mcu-so-far/intro-1652218150.jpg",
+    "source": "https://www.looper.com/859285/every-comics-accurate-costume-weve-seen-in-the-mcu-so-far/",
+    "credit": "Looper"
+  },
+  "vision": {
+    "url": "https://cdn.mos.cms.futurecdn.net/wdTVg4vX4FnHLeLVRwJedh-1280-80.jpeg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/paul-bettany-iron-man-jon-favreau-threw-shade-at-him",
+    "credit": "CinemaBlend"
+  },
+  "strange": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/WaRG8bmXXhXDtVkZDYf6R5.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/benedict-cumberbatch-reacts-to-doctor-strange-in-the-multiverse-of-madness-teaser-going-viral",
+    "credit": "CinemaBlend"
+  },
+  "sam": {
+    "url": "https://www.slashfilm.com/img/gallery/why-marvel-delayed-avengers-doomsday-secret-wars/intro-1748005807.jpg",
+    "source": "https://www.slashfilm.com/1867384/why-marvel-delayed-avengers-doomsday-secret-wars/",
+    "credit": "/Film"
+  },
+  "bucky": {
+    "url": "https://www.looper.com/img/gallery/5-marvel-characters-who-were-completely-rewritten-for-the-movies/intro-1766795428.jpg",
+    "source": "https://www.looper.com/2061346/marvel-characters-completely-rewritten-movies/",
+    "credit": "Looper"
+  },
+  "carol": {
+    "url": "https://media.wired.com/photos/5c8025dfedfea42f35917d1c/4%3A3/w_1163%2Ch_872%2Cc_limit/Culture_CaptainMarvel7.jpg",
+    "source": "https://www.wired.com/story/captain-marvel-is-about-female-power-not-empowerment/",
+    "credit": "WIRED"
+  },
+  "peter": {
+    "url": "https://elcomercio.pe/resizer/v2/AYO47RSRNFH53MSBYJ4LLQOCZY.jpg?auth=6cb5add470f904cc7aaa3428931f4fb1c8ad78403e00e805b85951ce94b43b10&height=1200&quality=75&smart=true&width=1200",
+    "source": "https://elcomercio.pe/mag/fama/venom-en-spider-man-no-way-home-explicacion-de-la-aparicion-de-tom-hardy-como-eddie-brock-en-la-pelicula-sin-camino-a-casa-peliculas-de-marvel-mcu-nnda-nnlt-noticia/",
+    "credit": "El Comercio"
+  },
+  "scott": {
+    "url": "https://elcomercio.pe/resizer/v2/H4FDX5WPHRFDTNTWZGAWUEEMVM.jpg?auth=04dfc3ccb1498323a9f2ea4bc2f6bf29b4fc0894c352cac986d19c2ec6243391&height=800&quality=75&smart=true&width=1200",
+    "source": "https://elcomercio.pe/mag/fama/ant-man-and-the-wasp-quantumania-escenas-post-creditos-explicacion-ant-man-3-post-credits-scenes-pelicula-de-marvel-mcu-nnda-nnlt-noticia/",
+    "credit": "El Comercio"
+  },
+  "hope": {
+    "url": "https://www.looper.com/img/gallery/ant-man-3-star-evangeline-lillys-own-son-once-called-her-the-worst-avenger/your-kids-are-your-worst-critics-1676572004.jpg",
+    "source": "https://www.looper.com/1202115/ant-man-3-star-evangeline-lillys-own-son-once-called-her-the-worst-avenger/",
+    "credit": "Looper"
+  },
+  "shuri": {
+    "url": "https://media.vanityfair.com/photos/636d47326c8df6c5bd43792b/4%3A3/w_1099%2Ch_824%2Cc_limit/vf1122-wakanda-forever.png",
+    "source": "https://www.vanityfair.com/hollywood/2022/11/how-black-panther-wakanda-forever-conquered-behind-the-scenes-personal-battles",
+    "credit": "Vanity Fair"
+  },
+  "tchalla": {
+    "url": "https://imgix.bustle.com/uploads/image/2020/8/31/7f2054e3-4968-4b9d-b098-406162f897a2-zem0140_v0051101.jpg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200",
+    "source": "https://www.inverse.com/entertainment/chadwick-boseman-black-panther",
+    "credit": "Inverse"
+  },
+  "namor": {
+    "url": "https://www.looper.com/img/gallery/why-black-panther-wakanda-forevers-underwater-vibranium-scene-looked-so-real/intro-1672878832.jpg",
+    "source": "https://www.looper.com/1156978/why-black-panther-wakanda-forevers-underwater-vibranium-scene-looked-so-real/",
+    "credit": "Looper"
+  },
+  "mbaku": {
+    "url": "https://www.looper.com/img/gallery/one-of-mbakus-best-lines-in-wakanda-forever-was-not-in-the-script/l-intro-1668480056.jpg",
+    "source": "https://www.looper.com/1101821/one-of-mbakus-best-lines-in-wakanda-forever-was-not-in-the-script/",
+    "credit": "Looper"
+  },
+  "shangchi": {
+    "url": "https://www.looper.com/img/gallery/why-shang-chis-dweller-in-darkness-is-more-important-than-you-realize/intro-1630704372.jpg",
+    "source": "https://www.looper.com/595774/why-shang-chis-dweller-in-darkness-is-more-important-than-you-realize/",
+    "credit": "Looper"
+  },
+  "yelena": {
+    "url": "https://cdn.mos.cms.futurecdn.net/NJLgkGHkwz7Yz5Ph6EbKq9-1280-80.jpg",
+    "source": "https://www.cinemablend.com/superheroes/yelena-loneliness-was-depicted-in-thunderbolts-was-so-moving-to-me",
+    "credit": "CinemaBlend"
+  },
+  "bob": {
+    "url": "https://www.slashfilm.com/img/gallery/marvel-had-to-make-one-change-to-sentrys-thunderbolts-story-due-to-spider-man/thunderbolts-embraces-sentrys-meta-origins-1747148845.jpg",
+    "source": "https://www.slashfilm.com/1858073/marvel-sentry-thunderbolts-story-change-spider-man/",
+    "credit": "/Film"
+  },
+  "walker": {
+    "url": "https://www.slashfilm.com/img/gallery/10-things-you-didnt-know-about-u-s-agent/l-intro-1633479444.jpg",
+    "source": "https://www.slashfilm.com/624969/things-you-didnt-know-about-u-s-agent/",
+    "credit": "/Film"
+  },
+  "alexei": {
+    "url": "https://www.looper.com/img/gallery/david-harbour-embraces-the-underdog-status-of-the-thunderbolts/intro-1668468608.jpg",
+    "source": "https://www.looper.com/1101645/david-harbour-embraces-the-underdog-status-of-the-thunderbolts/",
+    "credit": "Looper"
+  },
+  "ghost": {
+    "url": "https://cdn.marvel.com/content/2x/thunderboltsghost.webp",
+    "source": "https://www.marvel.com/articles/movies/meet-the-thunderbolts-behind-the-scenes",
+    "credit": "Marvel"
+  },
+  "reed": {
+    "url": "https://elcomercio.pe/resizer/v2/2YLQGGKNZFHQZIDYOOOLKG6M4Y.jpg?auth=c41420f4e8fb3dacf83bbbd130a7846392219a920ff8998027aac724b69a0bdd&height=528&quality=75&smart=true&width=980",
+    "source": "https://elcomercio.pe/mag/fama/que-ver/the-fantastic-four-first-steps-explicacion-de-las-escenas-post-creditos-de-la-pelicula-los-4-fantasticos-primeros-pasos-post-credits-scenes-explained-marvel-nnda-nnlt-noticia/",
+    "credit": "El Comercio"
+  },
+  "sue": {
+    "url": "https://images.thedirect.com/media/photos/sue_1.png",
+    "source": "https://thedirect.com/article/fantastic-four-2025-final-runtime-marvel-fans-love",
+    "credit": "The Direct"
+  },
+  "johnny": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/ebon-moss-bachrach-joseph-quinn-the-fantastic-four-first-steps-683ea5c08715f.jpg?crop=0.378xw%3A0.895xh%3B0.588xw%2C0.105xh&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/movies/a64951917/joseph-quinn-villain-fantastic-four/",
+    "credit": "Digital Spy"
+  },
+  "ben": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/8YSWuD4K5vjvFBohERiobm.jpg",
+    "source": "https://www.gamesradar.com/entertainment/superhero-movies/the-fantastic-four-first-steps-easter-eggs-cameos-references-marvel-mcu-doctor-doom/",
+    "credit": "GamesRadar+"
+  },
+  "franklin": {
+    "url": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/1760afc8-4f93-4de9-bff0-87d9193f53d0/Screenshot%2B%28820%29.png",
+    "source": "https://geektyrant.com/news/new-rumor-claims-first-avengers-doomsday-trailer-may-hit-our-screens-much-earlier-than-expected",
+    "credit": "GeekTyrant",
+    "scene": "Franklin Richards và Doctor Doom trong cảnh giữa danh đề Fantastic Four: First Steps",
+    "alternate": {
+      "url": "https://guardiansofthefandom.com/wp-content/uploads/2025/08/Franklin-Richards-touching-doctor-doom-face-in-fantastic-four-first-steps-post-credit-scene-1024x683.webp",
+      "source": "https://guardiansofthefandom.com/shane-black-rdj-doctor-doom-avengers-doomsday/",
+      "credit": "Guardians of the Fandom"
+    }
+  },
+  "doom": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengersdoomsday_dr_doom_6cc246af.jpeg?region=0%2C0%2C1300%2C730",
+    "source": "https://movies.disney.com/avengers-doomsday",
+    "credit": "Disney Movies",
+    "alternate": {
+      "url": "https://c.ndtvimg.com/2026-08/mj20p4do_avengers-_625x300_15_August_26.jpg?im=FitAndFill%2Calgorithm%3Ddnn%2Cwidth%3D773%2Cheight%3D435",
+      "source": "https://www.ndtv.com/entertainment/avengers-doomsday-trailer-2-shows-robert-downey-jrs-doctor-doom-in-action-watch-11913854",
+      "credit": "NDTV"
+    }
+  },
+  "xavier": {
+    "url": "https://m.media-amazon.com/images/M/MV5BOWU5YjA2OGYtYjgyZS00M2YxLWFlNmItY2Y0NWI4MTI5MTA3XkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt0290334/characters/nm0001772/",
+    "credit": "IMDb"
+  },
+  "magneto": {
+    "url": "https://mckellen.com/images/xmen/ban-02.jpg",
+    "source": "https://mckellen.com/cinema/x3/reviews.htm",
+    "credit": "Ian McKellen",
+    "alternate": {
+      "url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/34F9349844A823F54A399097C4DA6706D642CECAF18B709FB411EB3083226E59/compose?format=webp&width=2560",
+      "source": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "credit": "Disney+"
+    }
+  },
+  "cyclops": {
+    "url": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_4%3A3%2Cf_auto%2Cq_auto%2Cg_auto/images/GettyImages/mmsport/308/01jpx43g3zemkaskerhe.jpg",
+    "source": "https://bamsmackpow.com/x-men-2000-ending-explained",
+    "credit": "Bam Smack Pow"
+  },
+  "beast": {
+    "url": "https://ilarge.lisimg.com/image/25849034/740full-beast-%28kelsey-grammer%29.jpg",
+    "source": "https://www.listal.com/viewimage/25849034",
+    "credit": "Listal"
+  },
+  "mystique": {
+    "url": "https://m.media-amazon.com/images/M/MV5BNTg0MTE2MzcwOV5BMl5BanBnXkFtZTcwMzk4MDQyMw%40%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt0290334/mediaviewer/rm4129197824/",
+    "credit": "IMDb"
+  },
+  "nightcrawler": {
+    "url": "https://fr.web.img2.acsta.net/medias/nmedia/18/35/06/08/1-diablo.jpg",
+    "source": "https://www.allocine.fr/personne/fichepersonne-29526/photos/detail/?cmediafile=18354777",
+    "credit": "AlloCin?"
+  },
+  "gambit": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/rPg58TY8yBiQ6Y6epx8ZXE.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/why-don-t-gambit-eyes-glow-deadpool-and-wolverine-big-reason-change-channing-tatum",
+    "credit": "CinemaBlend"
+  },
+  "wolverine": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/6gzqcyGovdzHrukxZpn7ab.jpg",
+    "source": "https://www.gamesradar.com/entertainment/marvel-movies/hugh-jackman-wolverine-audition-kevin-feige-kind-gesture-x-men/",
+    "credit": "GamesRadar+"
+  },
+  "deadpool": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A262%2Ccw%3A675%2Cch%3A675%2Cq%3A80%2Cw%3A675/o8ZYKuaZQVGTCxhZUBddGT.jpg",
+    "source": "https://www.gamesradar.com/entertainment/superhero-movies/deadpool-and-wolverine-director-shawn-levy-wade-wilson-pansexuality-vanessa/",
+    "credit": "GamesRadar+"
+  },
+  "jean": {
+    "url": "https://ilarge.lisimg.com/image/1315598/740full-x--men%3A-the-last-stand-screenshot.jpg",
+    "source": "https://www.listal.com/viewimage/1315598",
+    "credit": "Listal",
+    "alternate": {
+      "url": "https://res.cloudinary.com/ybmedia/image/upload/c_crop%2Ch_676%2Cw_1014%2Cx_93%2Cy_0/c_fill%2Cf_auto%2Ch_1200%2Cq_auto%2Cw_1600/v1/m/a/f/afa70b8f099aedbe848c799a68c8643ab9dd22bf/Jean-Grey-X-Men-The-Last-Stand.jpg",
+      "source": "https://www.yardbarker.com/entertainment/articles/could_x_mens_famke_janssen_return_as_jean_grey_in_deadpool_wolverine/s1_17316_40278138",
+      "credit": "Yardbarker"
+    }
+  },
+  "peggy": {
+    "url": "https://www.toledoblade.com/image/2015/01/27/1140x_a10-7_cTC/Agent-Carter-jpg-1.jpg",
+    "source": "https://www.toledoblade.com/a-e/tv-radio/2015/01/28/Hayley-Atwell-enjoys-being-part-of-Marvel-Universe/stories/20150127183",
+    "credit": "The Blade"
+  },
+  "fury": {
+    "url": "https://static.independent.co.uk/2022/08/02/09/newFile-3.jpg?fit=crop&height=630&width=1200",
+    "source": "https://www.independent.co.uk/arts-entertainment/films/news/samuel-l-jackson-marvel-movies-contract-b2621083.html",
+    "credit": "The Independent"
+  },
+  "pepper": {
+    "url": "https://m.media-amazon.com/images/M/MV5BNjFjOWI4ZDYtNGRkMi00MWVlLTg4YzktYzA3YWZmYTg5M2U1XkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/es/news/ni65228773/",
+    "credit": "IMDb"
+  },
+  "rhodey": {
+    "url": "https://cdn.marvel.com/content/2x/042wmr_ons_mas_mob_02-v2_0.jpg",
+    "source": "https://www.marvel.com/characters/war-machine-james-rhodes/on-screen/profile",
+    "credit": "Marvel"
+  },
+  "redskull": {
+    "url": "https://m.media-amazon.com/images/M/MV5BOTczYWQzN2QtNzNmZi00MGM3LWFiZDktNjkzNWYwNzlmMDk2XkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt0458339/characters/nm0915989/",
+    "credit": "IMDb"
+  },
+  "howard": {
+    "url": "https://cdn.mos.cms.futurecdn.net/zE4QgwLX4F7WRnV7Tpsf6C.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/captain-america-star-you-dont-realize-how-good-you-have-marvel-over-dominic-cooper",
+    "credit": "CinemaBlend"
+  },
+  "odin": {
+    "url": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/18/24/1528905527-odin-thor-cornation.jpg?crop=0.42533333333333334xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/movies/a859410/infinity-stones-theory-odin-tesseract-aether-asgard/",
+    "credit": "Digital Spy"
+  },
+  "hela": {
+    "url": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/17/15/1491829948-screen-shot-2017-04-10-at-141239.jpg",
+    "source": "https://www.digitalspy.com/movies/a864957/avengers-4-theory-thor-use-hela-revive-loki/",
+    "credit": "Digital Spy"
+  },
+  "jane": {
+    "url": "https://www.looper.com/img/gallery/what-only-hardcore-marvel-fans-know-about-thor-love-and-thunders-omnipotence-city/l-intro-1657062174.jpg",
+    "source": "https://www.looper.com/917576/what-only-hardcore-marvel-fans-know-about-thor-love-and-thunders-omnipotence-city/",
+    "credit": "Looper"
+  },
+  "valkyrie": {
+    "url": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/18/05/1517238326-valkyrie-tessa-thompson-thor-ragnarok.jpg?crop=1xw%3A0.483046875xh%3B0%2C0.104xh",
+    "source": "https://www.digitalspy.com/movies/a38760739/thor-love-thunder-valkyrie-powers-tessa-thompson/",
+    "credit": "Digital Spy"
+  },
+  "quill": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/guardians_of_the_galaxy_vol_9a425bd6.jpeg?region=456%2C0%2C565%2C562",
+    "source": "https://www.disneylatino.com/novedades/que-sucede-con-peter-quill-al-final-de-guardianes-de-la-galaxia-vol-3",
+    "credit": "Disney Latino"
+  },
+  "gamora": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/gamora_d0fe6874.png?region=456%2C0%2C790%2C790",
+    "source": "https://www.disney.com.br/novidades/zoe-saldana-revela-os-segredos-por-tras-de-gamora-sua-personagem-em-guardioes-da-galaxia",
+    "credit": "Disney Brasil"
+  },
+  "rocket": {
+    "url": "https://www.slashfilm.com/img/gallery/forget-star-lord-rocket-is-the-real-lead-and-heart-of-guardians-of-the-galaxy-vol-3/intro-1682963127.jpg",
+    "source": "https://www.slashfilm.com/1273147/rocket-is-the-real-lead-and-heart-of-guardians-of-the-galaxy-vol-3/",
+    "credit": "/Film"
+  },
+  "groot": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/iamgroot3_52cf0a6d.jpeg?region=0%2C0%2C936%2C528",
+    "source": "https://news.disney.com/i-am-groot",
+    "credit": "Disney",
+    "alternate": {
+      "url": "https://hips.hearstapps.com/hmg-prod/images/i-am-groot-season-2-marvel-64d096d3b18ef.jpg?crop=0.5625xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A",
+      "source": "https://www.digitalspy.com/tv/ustv/a44747596/guardians-of-the-galaxy-i-am-groot-trailer/",
+      "credit": "Digital Spy"
+    }
+  },
+  "drax": {
+    "url": "https://www.elplural.com/uploads/s1/26/58/55/8/dave-bautista-drax.jpeg",
+    "source": "https://www.elplural.com/el-telescopio/gaming/dave-bautista-negocia-convertirse-kratos-serie-god-of-war_397226102",
+    "credit": "El Plural"
+  },
+  "mantis": {
+    "url": "https://www.looper.com/img/gallery/gotg-pom-klementieffs-mantis-performance-was-inspired-by-dancing-bug-videos-her-childhood/l-intro-1683415871.jpg",
+    "source": "https://www.looper.com/1278809/gotg-pom-klementieff-mantis-inspired-dancing-bug-videos-childhood/",
+    "credit": "Looper"
+  },
+  "nebula": {
+    "url": "https://cdn.mos.cms.futurecdn.net/228aSV8tWRkYWmaHPgGAP3-1200-80.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/guardians-of-the-galaxy-vol-3s-karen-gillan-shares-her-favorite-thing-about-playing-nebula",
+    "credit": "CinemaBlend"
+  },
+  "collector": {
+    "url": "https://media.wired.com/photos/5927311b7034dc5f91bede1a/3%3A2/w_2560%2Cc_limit/BenicioDelToro.jpg",
+    "source": "https://www.wired.com/2016/02/episode-viii-cast-benicio-del-toro-laura-dern/",
+    "credit": "WIRED"
+  },
+  "ronan": {
+    "url": "https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/ronan-accuser-guardians-galaxy-1547556755.jpg?crop=1.00xw%3A0.753xh%3B0%2C0.0597xh&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/movies/a25901968/kree-mcu-captain-marvel-supreme-intelligence/",
+    "credit": "Digital Spy"
+  },
+  "ego": {
+    "url": "https://www.looper.com/img/uploads/2017/05/kurt-russell-ego-guardians-780x438.jpg",
+    "source": "https://www.looper.com/63364/kurt-russell-guardians-galaxy-vol-2-young/",
+    "credit": "Looper"
+  },
+  "yondu": {
+    "url": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/a89c0466-174f-4ec9-93f1-97e3f60e6381/Michael%2BRooker%E2%80%99s%2BSecret%2BRole%2Bin%2BSUPERMAN%2BHas%2BBeen%2BRevealed.jpg",
+    "source": "https://geektyrant.com/news/michael-rookers-secret-role-in-superman-has-been-revealed",
+    "credit": "GeekTyrant"
+  },
+  "ultron": {
+    "url": "https://www.denofgeek.com/wp-content/uploads/2018/02/ultron.jpg?fit=620%2C390",
+    "source": "https://www.denofgeek.com/movies/defending-avengers-age-of-ultron/",
+    "credit": "Den of Geek"
+  },
+  "pietro": {
+    "url": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_720%2Car_16%3A9%2Cf_auto%2Cq_auto%2Cg_auto/shape/cover/sport/cacd8898b0678e7cb045f81fbe5f0bc430d4c6489e2434ee6286887ffa6f9f2c.jpg",
+    "source": "https://winteriscoming.net/2021/05/27/aaron-taylor-johnson-play-spider-man-villain-kraven-hunter-solo-movie/",
+    "credit": "Winter Is Coming"
+  },
+  "hank": {
+    "url": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/18/25/1529582593-hank-pym-michael-douglas-ant-man.jpg?crop=0.8266666666666667xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/movies/a859974/ant-man-and-the-wasp-civil-war-hank-pym-pissed-off-michael-douglas/",
+    "credit": "Digital Spy"
+  },
+  "janet": {
+    "url": "https://cdn.mos.cms.futurecdn.net/QqkeeqQmKEizBe5YVKZAaj.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/why-i-am-delightfully-surprised-ant-man-and-the-wasp-quantumania-didnt-follow-one-recent-marvel-trend",
+    "credit": "CinemaBlend"
+  },
+  "cassie": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/bLEELmU3ThNXXw2DzSH2KY.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/ant-man-3s-kathryn-newton-describes-her-version-of-cassie-lang",
+    "credit": "CinemaBlend"
+  },
+  "ross": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/eb_captain-america-bnw_thaddeusross_sp_0eb7c8bf.jpeg?region=0%2C0%2C1024%2C768",
+    "source": "https://marvel.disney.co.jp/movie/captain-america-bnw/character/thaddeusross",
+    "credit": "Marvel Japan"
+  },
+  "stern": {
+    "url": "https://m.media-amazon.com/images/M/MV5BMzliZWNiOWYtNGU2My00MDJiLWJlZTMtNTc1MDVmZTRmYzlmXkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/news/ni65160822/",
+    "credit": "IMDb"
+  },
+  "blonsky": {
+    "url": "https://www.looper.com/img/gallery/she-hulks-tim-roth-explains-why-two-hulks-actually-are-better-than-one/intro-1659387653.jpg",
+    "source": "https://www.looper.com/948562/she-hulks-tim-roth-explains-why-two-hulks-actually-are-better-than-one/",
+    "credit": "Looper"
+  },
+  "zemo": {
+    "url": "https://imgix.bustle.com/uploads/image/2021/4/21/49057460-d7ee-4e20-b4f0-0d6577800c0b-img_20191112_215649-1440x800.jpg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200",
+    "source": "https://www.elitedaily.com/p/35-zemo-quotes-from-the-falcon-the-winter-soldier-for-your-good-bad-side-72955307",
+    "credit": "Elite Daily"
+  },
+  "wong": {
+    "url": "https://www.looper.com/img/gallery/doctor-strange-2s-benedict-wong-gushes-over-the-wonderful-character-progression-of-wong-exclusive/intro-1652271185.jpg",
+    "source": "https://www.looper.com/858627/doctor-strange-2s-benedict-wong-gushes-over-the-wonderful-character-progression-of-wong-exclusive/",
+    "credit": "Looper"
+  },
+  "ancient": {
+    "url": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/16/15/1460535115-doctor-strange-trailer-tilda-swinton-ancient-one.jpg?crop=0.418xw%3A1.00xh%3B0.133xw%2C0&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/movies/a36899745/doctor-strange-tilda-swinton-ancient-one-whitewashing-kevin-feige/",
+    "credit": "Digital Spy"
+  },
+  "mordo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/EkhHrP7oUnTRTzZjkvrdPZ.png",
+    "source": "https://www.cinemablend.com/streaming-news/great-chiwetel-ejiofor-movies-and-how-to-watch-them-online",
+    "credit": "CinemaBlend"
+  },
+  "clea": {
+    "url": "https://images.thedirect.com/media/photos/6clea.png",
+    "source": "https://thedirect.com/article/deadpool-3-mcu-characters-appear",
+    "credit": "The Direct"
+  },
+  "america": {
+    "url": "https://imgix.bustle.com/uploads/image/2022/7/28/c312b533-4e66-4387-b182-cb2b9aae12e4-srv-15948_r-1.jpg?crop=faces&fit=crop&fm=jpg&h=675&w=1200",
+    "source": "https://www.inverse.com/entertainment/xochitl-gomez-doctor-strange-2-interview",
+    "credit": "Inverse"
+  },
+  "sylvie": {
+    "url": "https://www.looper.com/img/gallery/lokis-costume-designer-explains-the-true-meaning-behind-sylvies-broken-horn-exclusive/intro-1626364447.jpg",
+    "source": "https://www.looper.com/462183/lokis-costume-designer-explains-the-true-meaning-behind-sylvies-broken-horn-exclusive/",
+    "credit": "Looper"
+  },
+  "mobius": {
+    "url": "https://www.looper.com/img/gallery/new-loki-clip-will-crack-you-up/intro-1621264814.jpg",
+    "source": "https://www.looper.com/412142/new-loki-clip-will-crack-you-up/",
+    "credit": "Looper"
+  },
+  "hwr": {
+    "url": "https://imgix.bustle.com/uploads/image/2021/7/29/6739fc82-0520-4a44-9a64-f286ad0bb3e1-screen-shot-2021-07-29-at-112403-am.png?crop=faces&fit=crop&fm=jpg&h=1200&w=1200",
+    "source": "https://www.inverse.com/entertainment/avengers-5-theory-introduces-a-heroic-kang-variant",
+    "credit": "Inverse"
+  },
+  "kang": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/fR8hLw5zCLQR3ZNwqBnM8W.jpg",
+    "source": "https://www.cinemablend.com/interviews/ant-man-quantumania-writer-tells-us-sort-of-where-the-council-of-kangs-are-meeting-in-their-scene",
+    "credit": "CinemaBlend"
+  },
+  "ouroboros": {
+    "url": "https://www.looper.com/img/gallery/loki-theory-season-2-theory-o-b-s-real-name-could-be-a-huge-marvel-easter-egg/intro-1698988551.jpg",
+    "source": "https://www.looper.com/1437581/loki-season-2-episode-5-a-d-doug-o-b-real-name-drax-gotg/",
+    "credit": "Looper"
+  },
+  "monica": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/g_disney_themarvels_1571_05_70038eaf.jpeg?region=1%2C0%2C1298%2C730",
+    "source": "https://movies.disney.com/the-marvels",
+    "credit": "Disney Movies",
+    "alternate": {
+      "url": "https://sportshub.cbsistatic.com/i/2023/04/11/a0684b81-96de-4a32-a426-9106849cb73a/captain-marvel-2-monica-rambeau-teyonah-parris.jpg?width=1200",
+      "source": "https://comicbook.com/movies/news/the-marvels-monica-rambeau-teyonah-parris-trailer-returns/",
+      "credit": "ComicBook.com"
+    }
+  },
+  "kamala": {
+    "url": "https://www.looper.com/img/gallery/the-ms-marvel-finale-scene-that-some-fans-are-already-calling-iconic/l-intro-1657751022.jpg",
+    "source": "https://www.looper.com/927056/the-ms-marvel-finale-scene-that-some-fans-are-already-calling-iconic/",
+    "credit": "Looper"
+  },
+  "binary": {
+    "url": "https://cdn.mos.cms.futurecdn.net/sohE8Y5uhtzjXRmMYJBnw6.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/lashana-lynch-mcu-future-the-marvels-wild-credits-scene-mcu-roles",
+    "credit": "CinemaBlend"
+  },
+  "agatha": {
+    "url": "https://media.vanityfair.com/photos/66eb0c34913c6f17d134baa3/1%3A1/w_2000%2Ch_2000%2Cc_limit/vf0924-agatha-all-along.jpg",
+    "source": "https://www.vanityfair.com/hollywood/story/agatha-all-along-disney-plus-marvel-review",
+    "credit": "Vanity Fair"
+  },
+  "billy": {
+    "url": "https://cdn.mos.cms.futurecdn.net/2bK9FJf3KnSjAi3hhXwRST.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/new-agatha-all-along-video-drops-big-reveal-about-that-mystery-car-wreck-and-confirms-teens-real-name",
+    "credit": "CinemaBlend"
+  },
+  "tommy": {
+    "url": "https://images.thedirect.com/media/photos/12tommymaximoff.png",
+    "source": "https://thedirect.com/article/wanda-maximoff-mcu-family-tree",
+    "credit": "The Direct",
+    "alternate": {
+      "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e4/Tommy_Maximoff.png/revision/latest?cb=20210707182645",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Tommy_Maximoff",
+      "credit": "Marvel Cinematic Universe Wiki"
+    }
+  },
+  "death": {
+    "url": "https://www.looper.com/img/gallery/aubrey-plazas-death-behind-the-scenes-of-agatha-all-along-was-horrifying/intro-1731076418.jpg",
+    "source": "https://www.looper.com/1708610/aubrey-plaza-death-agatha-all-along-behind-the-scenes-makeup/",
+    "credit": "Looper"
+  },
+  "wenwu": {
+    "url": "https://cdn.mos.cms.futurecdn.net/MpHdn4GUNyYhNunXx9iCtn.jpg",
+    "source": "https://www.cinemablend.com/news/2572854/shang-chi-and-the-legend-of-the-ten-rings-cast-where-youve-seen-the-actors-before",
+    "credit": "CinemaBlend"
+  },
+  "xialing": {
+    "url": "https://www.slashfilm.com/img/gallery/shang-chi-star-menger-zhang-on-kicking-simu-lius-ass-and-why-xialing-is-more-than-the-cool-asian-sidekick-interview/intro-1629909807.jpg",
+    "source": "https://www.slashfilm.com/585842/shang-chi-star-menger-zhang-on-kicking-simu-lius-ass-and-being-more-than-the-sidekick-interview/",
+    "credit": "/Film"
+  },
+  "arishem": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/eb_eternals_12450_12522_12471_12455_12512_sp_860a6ec2.jpeg",
+    "source": "https://marvel.disney.co.jp/movie/eternals/character/arishem",
+    "credit": "Marvel Japan"
+  },
+  "ersi": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/gemma-chan-sersi-eternals-1634628648.jpg?crop=0.581xw%3A0.873xh%3B0.272xw%2C0.0587xh&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/movies/a38131695/marvel-eternals-gemma-chan-diverse-casting-future/",
+    "credit": "Digital Spy"
+  },
+  "ikaris": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/kCNuUgizi86jXZEG7WKnXP.jpeg",
+    "source": "https://www.cinemablend.com/streaming-news/richard-madden-what-to-watch-if-you-liked-the-eternals-star",
+    "credit": "CinemaBlend"
+  },
+  "malekith": {
+    "url": "https://www.slashfilm.com/img/gallery/the-most-controversial-mcu-costumes-of-all-time/malekith-1696623379.jpg",
+    "source": "https://www.slashfilm.com/1415789/most-controversial-mcu-costumes-all-time/",
+    "credit": "/Film"
+  },
+  "talos": {
+    "url": "https://m.media-amazon.com/images/M/MV5BMjMyNjEwMDU0OF5BMl5BanBnXkFtZTgwMzUzNzM0NzM%40._V1_.jpg",
+    "source": "https://www.imdb.com/name/nm0578853/mediaviewer/rm1352953600/",
+    "credit": "IMDb",
+    "alternate": {
+      "url": "https://lumiere-a.akamaihd.net/v1/images/th_captain-marvel_12479_12525_12473_9bb0574b.jpeg",
+      "source": "https://marvel.disney.co.jp/movie/captain-marvel/character/talos",
+      "credit": "Marvel Japan"
+    }
+  },
+  "giah": {
+    "url": "https://www.looper.com/img/gallery/secret-invasion-emilia-clarke-made-sure-not-to-repeat-this-got-mistake-with-giah/l-intro-1687801190.jpg",
+    "source": "https://www.looper.com/1323478/secret-invasion-emilia-clarke-made-sure-not-repeat-got-mistake-giah-daenerys/",
+    "credit": "Looper"
+  },
+  "gravik": {
+    "url": "https://www.tvline.com/tvline/previews/secret-invasion-kingsley-ben-adir-gravik-vendetta-against-fury-talos-1235005055/secret-invasion-1x01-gravik.jpg",
+    "source": "https://tvline.com/previews/secret-invasion-kingsley-ben-adir-gravik-vendetta-against-fury-talos-1235005055/",
+    "credit": "TVLine"
+  },
+  "may": {
+    "url": "https://m.media-amazon.com/images/M/MV5BNjBhZjU1MjgtMDQzYy00OTEyLTkxNjQtYWFiOGMzZTFlZDU0XkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt2250912/characters/nm0000673/",
+    "credit": "IMDb",
+    "alternate": {
+      "url": "https://peru21.pe/sites/default/efsfiles/2023-10/A2YV2A5J5BAETMIUU3LBNYMLUM.jpg",
+      "source": "https://peru21.pe/cheka/spider-man-no-way-home-por-esta-razon-la-muerte-de-la-tia-may-era-inevitable-peter-parker-sin-camino-a-casa-peliculas-de-marvel-mcu-nnda-nnlt-noticia/",
+      "credit": "Per?21"
+    }
+  },
+  "vulture": {
+    "url": "https://www.aceshowbiz.com/images/still/spider-man-homecoming-image06.jpg",
+    "source": "https://www.aceshowbiz.com/still/00005822/spider-man-homecoming-image06.html",
+    "credit": "AceShowbiz",
+    "alternate": {
+      "url": "https://www.looper.com/img/gallery/how-these-characters-reacted-when-discovering-spider-mans-identity/vulture-spares-peters-life-in-spider-man-homecoming-1603914252.jpg",
+      "source": "https://www.looper.com/269299/how-these-characters-reacted-when-discovering-spider-mans-identity/",
+      "credit": "Looper"
+    }
+  },
+  "mysterio": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/wvmZCDi9AMerjRJCHJ8nt3.png",
+    "source": "https://www.cinemablend.com/movies/jake-gyllenhaal-is-teaming-up-with-extraction-director-for-a-new-comic-book-movie",
+    "credit": "CinemaBlend"
+  },
+  "peterraimi": {
+    "url": "https://www.looper.com/img/gallery/how-you-can-watch-sam-raimis-spider-man-trilogy-before-spider-man-no-way-home/intro-1637628150.jpg",
+    "source": "https://www.looper.com/668186/how-you-can-watch-sam-raimis-spider-man-trilogy-before-spider-man-no-way-home/",
+    "credit": "Looper"
+  },
+  "peterwebb": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/wKJbKBsYQQqLtNKs5KVgyC.png",
+    "source": "https://www.cinemablend.com/superheroes/spider-man/andrew-garfields-amazing-spider-man-2-disney-crazy-alternate-ending",
+    "credit": "CinemaBlend",
+    "alternate": {
+      "url": "https://www.looper.com/img/gallery/why-fans-think-andrew-garfield-plays-the-most-comic-accurate-spider-man/fans-believe-andrew-captures-the-humor-from-spider-man-in-marvel-comics-1657211389.jpg",
+      "source": "https://www.looper.com/919818/why-fans-think-andrew-garfield-plays-the-most-comic-accurate-spider-man/",
+      "credit": "Looper"
+    }
+  },
+  "goblin": {
+    "url": "https://m.media-amazon.com/images/M/MV5BYTcxZTE4ZTgtZDk0NC00NzBmLTlkYzItNjY0N2JhNmI5OWE0XkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt10872600/characters/nm0000353/",
+    "credit": "IMDb"
+  },
+  "otto": {
+    "url": "https://www.looper.com/img/gallery/confusing-moments-in-spider-man-no-way-home-explained/intro-1639779571.jpg",
+    "source": "https://www.looper.com/711293/confusing-moments-in-spider-man-no-way-home-explained/",
+    "credit": "Looper"
+  },
+  "electro": {
+    "url": "https://townsquare.media/site/442/files/2021/12/attachment-electro.jpg?a=t&h=420&q=89&s=0&w=630&zc=1",
+    "source": "https://screencrush.com/jamie-foxx-didnt-want-to-be-blue-electro-again/",
+    "credit": "ScreenCrush"
+  },
+  "kate": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/hailee-steinfeld-hawkeye-1637598311.jpg?crop=0.558xw%3A1.00xh%3B0.0953xw%2C0&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/tv/ustv/a38548782/hawkeye-hailee-steinfeld-finale-mcu-character-return/",
+    "credit": "Digital Spy"
+  },
+  "maya": {
+    "url": "https://www.looper.com/img/gallery/hawkeye-directors-confirm-what-we-suspected-all-along-about-mayas-true-superpower/intro-1638846893.jpg",
+    "source": "https://www.looper.com/679494/hawkeye-directors-confirm-what-we-suspected-all-along-about-mayas-true-superpower/",
+    "credit": "Looper"
+  },
+  "fisk": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/zvs2PwCRKzgLaJ78KBR2H.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/vincent-donofrio-shares-exciting-message-abut-intense-and-wonderful-scene-in-daredevil-born-again-and-fans-are-hyped",
+    "credit": "CinemaBlend"
+  },
+  "matt": {
+    "url": "https://cdn.mos.cms.futurecdn.net/kACiMYGm3ktD8T9KjkgkNh.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/daredevil-born-again-updated-cast-list-including-charlie-cox",
+    "credit": "CinemaBlend"
+  },
+  "frank": {
+    "url": "https://www.infobae.com/resizer/v2/2DPWRC6C6VAWJMLHQDBZZAYD5I.png?auth=ad0db59a8ef4717a36df34effd2c7af2a8ea08757f830b8c47e19bd17eaa5e2d",
+    "source": "https://www.infobae.com/malditos-nerds/2025/03/10/the-punisher-jon-bernthal-revela-detalles-sobre-el-especial-del-personaje-a-cargo-de-marvel-studios/",
+    "credit": "Infobae"
+  },
+  "marc": {
+    "url": "https://www.looper.com/img/gallery/these-two-moon-knight-characters-almost-had-a-game-changing-costume-swap/intro-1649209812.jpg",
+    "source": "https://www.looper.com/823124/these-two-moon-knight-characters-almost-had-a-game-changing-costume-swap/",
+    "credit": "Looper"
+  },
+  "khonshu": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/screen-shot-2022-03-30-at-11-22-50-am-1648653981.png?crop=0.631xw%3A1.00xh%3B0.184xw%2C0&resize=980%3A%2A",
+    "source": "https://www.menshealth.com/entertainment/a39585636/moon-knight-who-voices-khonshu-f-murray-abraham/",
+    "credit": "Men?s Health"
+  },
+  "jen": {
+    "url": "https://www.looper.com/img/gallery/the-real-reason-the-1990s-she-hulk-movie-was-scrapped/intro-1660678676.jpg",
+    "source": "https://www.looper.com/964806/the-real-reason-the-1990s-she-hulk-movie-was-scrapped/",
+    "credit": "Looper"
+  },
+  "gorr": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/g_disneyplus_thorloveandthunder_stills_14_aa626d33.jpeg?region=1%2C0%2C1298%2C730",
+    "source": "https://movies.disney.com/thor-love-and-thunder",
+    "credit": "Disney Movies"
+  },
+  "love": {
+    "url": "https://images.thedirect.com/media/photos/love.png",
+    "source": "https://thedirect.com/article/thor-love-and-thunder-cast-characters-marvel-list",
+    "credit": "The Direct"
+  },
+  "okoye": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/black_panther_wakanda_forever_14_f4540f29.jpeg?region=1165%2C0%2C1670%2C1670",
+    "source": "https://www.disney.com.br/novidades/pantera-negra-wakanda-para-sempre-quais-atores-do-primeiro-filme-estarao-na-nova-producao",
+    "credit": "Disney Brasil"
+  },
+  "killmonger": {
+    "url": "https://imgix.bustle.com/uploads/image/2021/1/16/4ffb0494-b101-4ca4-b27d-4bf4369862d6-killmonger-black-panther.jpg",
+    "source": "https://www.inverse.com/entertainment/black-panther-2-killmonger-rumor-leaks",
+    "credit": "Inverse"
+  },
+  "riri": {
+    "url": "https://www.tvline.com/tvline/interviews/ironheart-mephisto-introduction-finale-sacha-baron-cohen-1235468809/ironheart-finale-mephisto-reveal.png.jpg",
+    "source": "https://www.tvline.com/interviews/ironheart-mephisto-introduction-finale-sacha-baron-cohen-1235468809/",
+    "credit": "TVLine"
+  },
+  "hood": {
+    "url": "https://www.looper.com/img/gallery/ironheart-review-dominique-thorne-shines-in-a-refreshing-marvel-series/catching-up-with-riri-williams-1750809191.jpg",
+    "source": "https://www.looper.com/1895019/ironheart-disney-plus-review/",
+    "credit": "Looper"
+  },
+  "mephisto": {
+    "url": "https://static.independent.co.uk/2025/07/02/10/42/Screenshot-2025-07-02-at-11-27-19.png",
+    "source": "https://www.independent.co.uk/arts-entertainment/tv/news/marvel-mephisto-ironheart-sacha-baron-cohen-villain-b2781639.html",
+    "credit": "The Independent"
+  },
+  "val": {
+    "url": "https://images.thedirect.com/media/photos/val1_dzazFz2.png",
+    "source": "https://thedirect.com/article/marvel-julia-louis-dreyfus-character-change",
+    "credit": "The Direct"
+  },
+  "taskmaster": {
+    "url": "https://cdn.mos.cms.futurecdn.net/eYtqZAkokAFGJTdKMZcTpe.jpg",
+    "source": "https://www.gamesradar.com/black-widow-olga-kurylenko-interview-taskmaster/",
+    "credit": "GamesRadar+"
+  },
+  "joaquin": {
+    "url": "https://m.media-amazon.com/images/M/MV5BN2U4ZmYzNGItZDY5NS00ZTBlLThhMDktZjgxNzYyZTE4MzM5XkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/news/ni64493514/",
+    "credit": "IMDb"
+  },
+  "sharon": {
+    "url": "https://www.looper.com/img/gallery/marvel-expert-reveals-whats-in-store-for-sharon-carter-post-falcon-and-winter-soldier/l-intro-1619533552.jpg",
+    "source": "https://www.looper.com/393780/marvel-expert-reveals-whats-in-store-for-sharon-carter-post-falcon-and-winter-soldier/",
+    "credit": "Looper"
+  },
+  "watcher": {
+    "url": "https://www.slashfilm.com/img/gallery/kevin-feige-hints-what-if-characters-may-appear-in-the-core-mcu/intro-1635511764.jpg",
+    "source": "https://www.slashfilm.com/646659/kevin-feige-hints-what-if-characters-may-appear-in-the-core-mcu/",
+    "credit": "/Film"
+  },
+  "carter": {
+    "url": "https://imgix.bustle.com/uploads/image/2024/12/16/b15c4dda/hayley-atwell-captain-carter.jpg",
+    "source": "https://www.inverse.com/entertainment/avengers-doomsday-hayley-atwell-return-captain-carter",
+    "credit": "Inverse"
+  },
+  "kahhori": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/pwBtFJtNVcGpDaXgxLcFD6.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/marvel-native-american-hero-kahhori-getting-comic-after-what-if-debut",
+    "credit": "CinemaBlend"
+  },
+  "reed838": {
+    "url": "https://www.slashfilm.com/img/gallery/doctor-strange-2-originally-featured-a-post-credits-scene-that-teased-the-fantastic-four/l-intro-1661971526.jpg",
+    "source": "https://www.slashfilm.com/988928/doctor-strange-2-originally-featured-a-post-credits-scene-that-teased-the-fantastic-four/",
+    "credit": "/Film"
+  },
+  "xavier838": {
+    "url": "https://i.insider.com/636a49e0113fe1001834f54c?auto=webp&format=jpeg&width=600",
+    "source": "https://www.businessinsider.com/marvel-introduced-mutants-mcu-x-men-2022-11",
+    "credit": "Business Insider"
+  },
+  "blackbolt": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/black_bolt_doctor_strange_in_the_multiverse_of_madness_3784d891.jpeg?region=0%2C25%2C1642%2C657",
+    "source": "https://www.disneylatino.com/novedades/quien-es-black-bolt-y-cuales-son-sus-poderes",
+    "credit": "Disney Latino"
+  },
+  "galactus": {
+    "url": "https://images.squarespace-cdn.com/content/51b3dc8ee4b051b96ceb10de/1764090098311-Q0V2MALMMLIONP9HRPE7/Screenshot%2B2025-11-25%2Bat%2B9.01.25%E2%80%AFAM.jpg?content-type=image%2Fjpeg&format=1500w",
+    "source": "https://geektyrant.com/news/ralph-ineson-hits-back-at-rob-liefeld-after-the-fantastic-four-vfx-criticism",
+    "credit": "GeekTyrant"
+  },
+  "surfer": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A240%2Ccw%3A1440%2Cch%3A1080%2Cq%3A80%2Cw%3A1440/GAqKMAVipxF6tRuHz64WA5.jpg",
+    "source": "https://www.gamesradar.com/entertainment/marvel-movies/might-we-see-fantastic-fours-shalla-bal-and-ironhearts-mephisto-share-the-screen-in-a-future-mcu-project-actor-julia-garner-hopes-so-i-would-come-back-in-tomorrow/",
+    "credit": "GamesRadar+"
+  },
+  "paradox": {
+    "url": "https://media.thepopverse.com/media/mrparadox_deadpool-wolverine-wc0h0cgm5mmffn53nylbqbnjwi.png",
+    "source": "https://www.thepopverse.com/deadpool-and-wolverine-matthew-macfadyen-role-explained",
+    "credit": "Popverse"
+  },
+  "cassandra": {
+    "url": "https://hips.hearstapps.com/hmg-prod/images/emma-corrin-deadpool-wolverine-662683468626e.jpg?crop=0.560xw%3A1.00xh%3B0.389xw%2C0&resize=1200%3A%2A",
+    "source": "https://www.digitalspy.com/movies/a60569389/deadpool-3-emma-corrin-cassandra-nova/",
+    "credit": "Digital Spy"
+  },
+  "laura": {
+    "url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/WXOIE2E6B5DV7O4PHRUCXNVRXE.jpg",
+    "source": "https://www.infobae.com/entretenimiento/2024/07/30/dafne-keen-revelo-como-fue-su-emotivo-reencuentro-con-hugh-jackman-para-deadpool-wolverine/",
+    "credit": "Infobae"
+  },
+  "blade": {
+    "url": "https://cdn.mos.cms.futurecdn.net/mmStPDRrC4qjAb6WEa3qM6.jpg",
+    "source": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/wesley-snipes-responds-rumors-blade-deadpool-3",
+    "credit": "CinemaBlend"
+  },
+  "elektra": {
+    "url": "https://www.flickeringmyth.com/wp-content/uploads/2024/08/jennifer-garner-elektra-deadpool-wolverine.jpg",
+    "source": "https://www.flickeringmyth.com/jennifer-garner-thanks-ryan-reynolds-and-shawn-levy-for-elektra-return-in-deadpool-wolverine/",
+    "credit": "Flickering Myth",
+    "alternate": {
+      "url": "https://s.yimg.com/ny/api/res/1.2/KCLJh6i5zEUrq_HWxRbYFQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MDtjZj13ZWJw/https%3A/media.zenfs.com/en/cinemablend_388/e216b1e9f7d8acc1abd9c55b6155342c",
+      "source": "https://www.yahoo.com/entertainment/fans-kept-commenting-elektra-different-144945155.html",
+      "credit": "CinemaBlend / Yahoo"
+    }
+  },
+  "storm": {
+    "url": "https://m.media-amazon.com/images/M/MV5BMTY3MzIzNzk3NF5BMl5BanBnXkFtZTcwMjk4MDQyMw%40%40._V1_.jpg",
+    "source": "https://www.imdb.com/media/rm3894316800/tt0290334",
+    "credit": "IMDb"
+  },
+  "rogue": {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/06/rogue-x-men.jpg",
+    "source": "https://comicbook.com/movies/news/10-most-powerful-mutants-marvel-x-men-movies/",
+    "credit": "ComicBook.com"
+  },
+  "kitty": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/Afo948hcFuebZcJiyRJVyT.jpg",
+    "source": "https://www.gamesradar.com/deadpool-director-tim-millers-kitty-pryde-spinoff-isnt-happening/",
+    "credit": "GamesRadar+"
+  },
+  "trask": {
+    "url": "https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/noticias/primera-imagen-de-peter-dinklage-en-x-men-days-of-future-past/6709853-1-esl-ES/Primera-imagen-de-Peter-Dinklage-en-X-Men-Days-of-Future-Past.jpg?crop=0.9372549019607843xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A",
+    "source": "https://www.fotogramas.es/noticias-cine/a515330/primera-imagen-de-peter-dinklage-en-x-men-days-of-future-past/",
+    "credit": "Fotogramas",
+    "alternate": {
+      "url": "https://conteudo.imguol.com.br/c/entretenimento/2013/07/31/peter-dinklage-caracterizado-como-o-personagem-bolivar-trask-fundador-das-trask-industries-do-filme-x-men-dias-de-um-futuro-esquecido-1375282525948_615x470.jpg",
+      "source": "https://cinema.uol.com.br/noticias/redacao/2013/07/31/ator-de-game-of-thrones-aparece-como-vilao-do-proximo-x-men.htm",
+      "credit": "UOL"
+    }
+  },
+  "stryker": {
+    "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A200%2Ccw%3A800%2Cch%3A600%2Cq%3A80%2Cw%3A800/TxtHFE79zFhCYvpdpF4cnC.jpg",
+    "source": "https://www.cinemablend.com/news/2477887/x-men-2s-brian-cox-is-down-to-play-stryker-in-the-mcu",
+    "credit": "CinemaBlend"
+  },
+  "sabretooth": {
+    "url": "https://fr.web.img4.acsta.net/medias/nmedia/18/68/62/70/19071444.jpg",
+    "source": "https://www.allocine.fr/personne/fichepersonne-24789/photos/detail/?cmediafile=19071444",
+    "credit": "AlloCin?"
+  },
+  "shaw": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/kevin_bacon_x-men_first_class_1_13f68fc3.jpeg?region=359%2C0%2C425%2C425",
+    "source": "https://www.disneylatino.com/novedades/los-4-datos-sobre-sebastian-shaw-el-personaje-de-kevin-bacon-en-x-men-primera-generacion",
+    "credit": "Disney Latino"
+  },
+  "quicksilver": {
+    "url": "https://cdn.mos.cms.futurecdn.net/gBYNYxHF5toUV4GPgHzcph-1920-80.jpg",
+    "source": "https://www.gamesradar.com/entertainment/marvel-movies/x-men-star-evan-peters-would-love-to-play-quicksilver-again-to-properly-explore-the-mutants-backstory-i-always-sort-of-played-it-like-a-guest-spot/",
+    "credit": "GamesRadar+"
+  },
+  "apocalypse": {
+    "url": "https://www.looper.com/img/gallery/x-men-apocalypses-oscar-isaac-opens-up-about-his-nightmare-on-set-experience/l-intro-1642219039.jpg",
+    "source": "https://www.looper.com/734961/x-men-apocalypses-oscar-isaac-opens-up-about-his-nightmare-on-set-experience/",
+    "credit": "Looper"
+  },
+  "deadpoolorig": {
+    "url": "https://www.looper.com/img/gallery/why-is-deadpool-in-x-men-origins-wolverine-different-from-the-mcu-version/why-deadpools-skin-is-different-in-x-men-origins-wolverine-1736784134.jpg",
+    "source": "https://www.looper.com/1759631/deadpool-different-wolverine-origins-mcu/",
+    "credit": "Looper"
+  },
+  "colossus": {
+    "url": "https://cdn.mos.cms.futurecdn.net/E55GXjjaLa7MQAQz67PYiV-840-80.jpg",
+    "source": "https://www.cinemablend.com/news/1685590/why-x-men-fans-should-be-excited-about-colossus-in-deadpool-2-according-to-the-actor",
+    "credit": "CinemaBlend"
+  },
+  "negasonic": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/image_d48e09ed.jpeg?region=0%2C0%2C1800%2C968",
+    "source": "https://www.20thcenturystudios.com/movies/deadpool",
+    "credit": "20th Century Studios",
+    "alternate": {
+      "url": "https://imgix.bustle.com/rehost/2016/9/13/daaba9b5-8725-4515-8803-71a7fc80db25.jpg?crop=faces&fit=crop&fm=jpg&h=900&w=1200",
+      "source": "https://www.bustle.com/articles/142736-why-negasonic-teenage-warhead-could-be-a-new-feminist-hero-for-the-x-men",
+      "credit": "Bustle"
+    }
+  },
+  "vanessa": {
+    "url": "https://m.media-amazon.com/images/M/MV5BMDYyNzRlNTgtNDU0Yy00ZTRiLThhMmUtZGI4MWIwYWRjMGFjXkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt1431045/mediaviewer/rm1971860224/",
+    "credit": "IMDb"
+  },
+  "cable": {
+    "url": "https://www.looper.com/img/gallery/the-major-deadpool-2-role-john-cena-auditioned-for/cena-was-actually-up-for-the-role-of-cable-in-deadpool-2-1642272697.jpg",
+    "source": "https://www.looper.com/735180/the-major-deadpool-2-role-john-cena-auditioned-for/",
+    "credit": "Looper"
+  },
+  "domino": {
+    "url": "https://m.media-amazon.com/images/M/MV5BOTM5ZWZlZDktZDJlMS00MDM3LWJlNmEtMTk4NjViMjQ4N2IxXkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt5463162/characters/nm5939164/",
+    "credit": "IMDb"
+  },
+  "magik": {
+    "url": "https://cdn.mos.cms.futurecdn.net/RC5s6SYJkDMAgF8FxTVuuh.png",
+    "source": "https://www.cinemablend.com/news/2487834/full-the-new-mutants-trailer-proves-that-the-movie-really-is-coming-and-might-be-good",
+    "credit": "CinemaBlend"
+  },
+  "danielle": {
+    "url": "https://img1.looper.com/img/gallery/why-the-cast-of-the-new-mutants-looks-so-familiar/blu-hunt-danielle-moonstar-mirage-1513785838.jpg",
+    "source": "https://www.looper.com/101582/cast-new-mutants-looks-familiar/",
+    "credit": "Looper"
+  },
+  "jack": {
+    "url": "https://cdn.mos.cms.futurecdn.net/G6TumcmdMxP3WEy99LbF3n.jpeg",
+    "source": "https://www.tomsguide.com/news/marvels-werewolf-by-night-is-100-on-rotten-tomatoes-what-the-critics-love",
+    "credit": "Tom?s Guide"
+  },
+  "elsa": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/hal0010_101_comp_zoi_v0002_r709_ca4e01c3.jpeg?region=266%2C0%2C1468%2C826",
+    "source": "https://press.disneyplus.com/disney-plus/werewolf-by-night/images",
+    "credit": "Disney+ Press"
+  },
+  "evolutionary": {
+    "url": "https://i.insider.com/64513525a19cbe00192dbe56?auto=webp&format=jpeg&width=600",
+    "source": "https://www.businessinsider.com/guardians-of-the-galaxy-3-characters-cast-real-life-photos-2023-5",
+    "credit": "Business Insider"
+  },
+  "simon": {
+    "url": "https://imgix.bustle.com/uploads/image/2026/1/29/655eb027/simon-williams-eyes.jpg?crop=faces&fit=crop&fm=jpg&h=675&w=1200",
+    "source": "https://www.inverse.com/entertainment/wonder-man-mutant",
+    "credit": "Inverse"
+  },
+  "jeanmcu": {
+    "url": "https://cdn.mos.cms.futurecdn.net/k92JD9GXKAZPu8n85HoJFT-1920-80.jpg",
+    "source": "https://www.gamesradar.com/entertainment/marvel-movies/sadie-sink-breaks-jean-grey-silence-by-teasing-the-x-men-icons-post-spider-man-brand-new-day-plans-jeans-struggle-will-be-important-in-the-future-of-her-character/",
+    "credit": "GamesRadar+"
+  },
+  "namora": {
+    "url": "https://lumiere-a.akamaihd.net/v1/images/eb_blackpanther-wf_namora_pc_b727467b.jpeg?region=921%2C0%2C878%2C878",
+    "source": "https://www.disney.com.br/novidades/4-curiosidades-sobre-mabel-cadena-atriz-que-interpreta-namora-em-pantera-negra-wakanda-para-sempre",
+    "credit": "Disney Brasil"
+  }
+}

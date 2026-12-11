@@ -1,0 +1,780 @@
+[
+  {
+    "id": "shield",
+    "name": "S.H.I.E.L.D.",
+    "fullName": "Strategic Homeland Intervention, Enforcement and Logistics Division",
+    "kind": "Cơ quan",
+    "scope": "Earth-616",
+    "aliases": [
+      "SHIELD",
+      "SSR"
+    ],
+    "summary": "Cơ quan tình báo kế thừa SSR, thu hồi hiện vật và khởi xướng việc thành lập Avengers.",
+    "history": [
+      "Thời Thế chiến II, SSR hợp tác với Steve Rogers, Peggy Carter và Howard Stark để phá chương trình vũ khí Tesseract của HYDRA. Sau chiến tranh, Peggy và Howard tham gia xây dựng S.H.I.E.L.D. từ nền tảng đó.",
+      "Năm 1995, Nick Fury gặp Carol Danvers và chứng kiến mức độ đe dọa từ ngoài Trái Đất. Ông phát triển Avengers Initiative. Khi Loki lấy Tesseract, S.H.I.E.L.D. dùng Helicarrier làm trung tâm phản ứng và tập hợp những người sau này thành Avengers.",
+      "Trong The Winter Soldier, Steve và Natasha phát hiện HYDRA đã xâm nhập sâu vào cơ quan. Họ công bố hồ sơ và làm thất bại Project Insight. Sự sụp đổ của bộ máy chính trong phim khiến Fury và một số đồng minh tiếp tục hoạt động qua mạng lưới riêng."
+    ],
+    "methods": [
+      "Đặc vụ chuyên trách như Fury, Maria Hill và Phil Coulson phối hợp nhiệm vụ tình báo, thu hồi vật chứng và theo dõi hiện tượng có nguồn gốc ngoài Trái Đất.",
+      "Helicarrier và các hệ thống dữ liệu cho phép triển khai quy mô lớn. Project Insight minh họa việc cùng hạ tầng đó có thể bị biến thành công cụ giám sát và tấn công hàng loạt."
+    ],
+    "people": {
+      "peggy": "Đồng sáng lập, từng phục vụ SSR",
+      "howard": "Đồng sáng lập, phụ trách nghiên cứu thời SSR",
+      "fury": "Giám đốc, khởi xướng Avengers Initiative",
+      "natasha": "Đặc vụ, công bố hồ sơ để phơi bày HYDRA",
+      "clint": "Đặc vụ thực địa",
+      "steve": "Đồng minh từ thời SSR",
+      "sharon": "Đặc vụ hỗ trợ Steve"
+    },
+    "events": [
+      "shield",
+      "cap1",
+      "agentcarter",
+      "carol",
+      "avengers"
+    ],
+    "sources": [
+      [
+        "Disney Movies · The Winter Soldier",
+        "https://movies.disney.com/captain-america-the-winter-soldier"
+      ],
+      [
+        "Disney+ · The First Avenger",
+        "https://www.disneyplus.com/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614"
+      ]
+    ]
+  },
+  {
+    "id": "hydra",
+    "name": "HYDRA",
+    "fullName": "HYDRA",
+    "kind": "Thế lực",
+    "scope": "Earth-616",
+    "aliases": [
+      "Hydra",
+      "Project Insight",
+      "Winter Soldier",
+      "Strucker"
+    ],
+    "summary": "Mạng lưới dùng thí nghiệm và đặc vụ nằm vùng để thao túng thể chế, từ Red Skull đến Project Insight.",
+    "history": [
+      "Trong Thế chiến II, Johann Schmidt chỉ huy HYDRA khai thác Tesseract để sản xuất vũ khí. Steve Rogers cùng SSR đập tan hệ thống của Schmidt. Bucky bị HYDRA tìm thấy sau lần rơi khỏi tàu.",
+      "Sau chiến tranh, Arnim Zola và các thành phần HYDRA luồn vào bộ máy an ninh mới. Nhiều thập kỷ sau, họ dùng đặc vụ nằm vùng, hồ sơ dự đoán hành vi và Winter Soldier để loại bỏ người cản trở.",
+      "Project Insight định dùng ba Helicarrier tấn công người bị thuật toán xem là mối đe dọa tương lai. Sau khi kế hoạch đổ vỡ, Avengers tiếp tục tấn công căn cứ của Strucker ở Sokovia, nơi Wanda và Pietro từng tham gia thí nghiệm."
+    ],
+    "methods": [
+      "Tesseract và quyền trượng của Loki lần lượt cung cấp nguồn lực cho vũ khí thời chiến và thí nghiệm. Các nhánh HYDRA dùng công nghệ riêng tùy thời kỳ.",
+      "Chương trình Winter Soldier kết hợp tăng cường thể chất, tẩy não và ngủ đông để giữ Bucky phục vụ trong nhiều thập kỷ. Project Insight mở rộng mô hình đàn áp từ mục tiêu cá nhân sang quy mô lớn."
+    ],
+    "people": {
+      "redskull": "Chỉ huy HYDRA thời Thế chiến II",
+      "bucky": "Nạn nhân bị lập trình thành Winter Soldier",
+      "wanda": "Từng là đối tượng thử nghiệm ở Sokovia",
+      "pietro": "Từng là đối tượng thử nghiệm ở Sokovia",
+      "steve": "Đối thủ từ thời Thế chiến II",
+      "natasha": "Phơi bày hồ sơ HYDRA"
+    },
+    "events": [
+      "cap1",
+      "shield",
+      "ultron",
+      "civilwar"
+    ],
+    "sources": [
+      [
+        "Disney Movies · The Winter Soldier",
+        "https://movies.disney.com/captain-america-the-winter-soldier"
+      ],
+      [
+        "Disney Movies · Age of Ultron",
+        "https://movies.disney.com/marvels-avengers-age-of-ultron"
+      ]
+    ]
+  },
+  {
+    "id": "sword",
+    "name": "S.W.O.R.D.",
+    "fullName": "Sentient Weapon Observation Response Division",
+    "kind": "Cơ quan",
+    "scope": "Earth-616",
+    "aliases": [
+      "SWORD",
+      "Vũ khí có tri giác",
+      "Westview"
+    ],
+    "summary": "Cơ quan do Maria Rambeau gây dựng, phụ trách những hệ thống có tri giác và điều tra biến cố Westview.",
+    "history": [
+      "Maria Rambeau xây dựng S.W.O.R.D. Monica lớn lên trong môi trường của cơ quan, trở thành đặc vụ và mất tích trong Blip. Khi quay lại, cô biết mẹ đã qua đời và Hayward đang điều hành.",
+      "Monica cùng đặc vụ FBI Jimmy Woo tiếp cận Westview. Darcy Lewis phát hiện chương trình phát sóng trong Hex. Hayward tập trung theo dõi dấu hiệu Vibranium của Vision, trong khi Monica tìm cách tiếp cận Wanda.",
+      "Hayward dùng năng lượng còn lưu trên drone từng vào Hex để kích hoạt White Vision từ cơ thể mà cơ quan giữ lại. Sau sự cố Westview, ông bị bắt. Loạt phim theo dõi hệ quả dự án White Vision và để ngỏ hướng đi tiếp theo của cơ quan."
+    ],
+    "methods": [
+      "S.W.O.R.D. triển khai trạm chỉ huy dã chiến, camera và drone để đo phản ứng quanh Hex. Chuyên gia dân sự và FBI cùng tham gia điều tra.",
+      "White Vision là chương trình tái kích hoạt cơ thể Vision bằng nguồn năng lượng thu được từ Hex. S.A.B.E.R. xuất hiện sau này với nhiệm vụ ứng phó ngoài không gian riêng."
+    ],
+    "people": {
+      "monica": "Đặc vụ, con của người sáng lập Maria Rambeau",
+      "vision": "Cơ thể Vision được dùng để triển khai White Vision",
+      "wanda": "Người tạo Hex và là tâm điểm vụ Westview"
+    },
+    "events": [
+      "wandavision",
+      "visionquest"
+    ],
+    "sources": [
+      [
+        "Disney+ · WandaVision",
+        "https://www.disneyplus.com/browse/entity-90affd1f-0851-48bc-9cab-c142d5c9c20c"
+      ],
+      [
+        "Los Angeles Times · Nguồn gốc S.W.O.R.D. và Monica",
+        "https://www.latimes.com/entertainment-arts/tv/story/2021-01-29/wandavision-marvel-geraldine-monica-rambeau-teyonah-parris"
+      ]
+    ]
+  },
+  {
+    "id": "avengers",
+    "name": "Avengers",
+    "fullName": "Avengers Initiative và đội Avengers",
+    "kind": "Đội anh hùng",
+    "scope": "Earth-616",
+    "aliases": [
+      "Biệt đội siêu anh hùng",
+      "Avengers Initiative",
+      "Earth’s Mightiest Heroes"
+    ],
+    "summary": "Đội siêu anh hùng lập tại trận New York, chia rẽ vì Hiệp định Sokovia và tái hợp để chống Thanos.",
+    "history": [
+      "Fury thúc đẩy sáng kiến từ sau cuộc gặp Carol. Đội hình ở trận New York gồm Tony, Steve, Thor, Bruce, Natasha và Clint. Họ đóng cổng Chitauri và trở thành biểu tượng phòng thủ Trái Đất.",
+      "Ultron và sự tàn phá ở Sokovia thúc đẩy đề xuất giám sát quốc tế. Hiệp định Sokovia chia đội theo cách họ nhìn nhận trách nhiệm và quyền tự chủ. Xung đột quanh Bucky làm cuộc chia rẽ sâu thêm.",
+      "Các nhóm chiến đấu riêng trong Infinity War. Sau Blip, Natasha duy trì liên lạc, Scott đưa ra đầu mối Quantum Realm và nhóm còn lại thực hiện Time Heist. Đội tập hợp lại trước Thanos tại trận cuối Endgame."
+    ],
+    "methods": [
+      "Căn cứ và phương tiện thay đổi từ Avengers Tower tới Avengers Compound. Stark cung cấp hệ thống liên lạc, phương tiện và hỗ trợ kỹ thuật.",
+      "Đội phối hợp người tăng cường, giáp công nghệ, huyền thuật và đồng minh như Wakanda, Guardians. Tên New Avengers sau Thunderbolts* gắn với một đội hình được công bố riêng."
+    ],
+    "people": {
+      "tony": "Thành viên sáng lập, nguồn lực công nghệ",
+      "steve": "Thành viên sáng lập, chỉ huy chiến trường",
+      "thor": "Thành viên sáng lập, chiến binh Asgard",
+      "bruce": "Thành viên sáng lập, khôi phục nạn nhân cú búng tay",
+      "natasha": "Thành viên sáng lập, duy trì liên lạc hậu Blip",
+      "clint": "Thành viên sáng lập, tham gia Time Heist",
+      "fury": "Người khởi xướng sáng kiến",
+      "sam": "Thành viên đời sau, kế nhiệm Captain America",
+      "wanda": "Gia nhập sau Sokovia",
+      "vision": "Thành viên ra đời trong khủng hoảng Ultron",
+      "rhodey": "Thành viên đời sau, War Machine"
+    },
+    "events": [
+      "avengers",
+      "ultron",
+      "civilwar",
+      "infinitywar",
+      "timeheist",
+      "endgame"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Avengers: Infinity War",
+        "https://movies.disney.com/avengers-infinity-war"
+      ],
+      [
+        "Disney Movies · Avengers: Endgame",
+        "https://movies.disney.com/avengers-endgame"
+      ]
+    ]
+  },
+  {
+    "id": "tva",
+    "name": "TVA",
+    "fullName": "Time Variance Authority",
+    "kind": "Cơ quan",
+    "scope": "Ngoài dòng thời gian",
+    "aliases": [
+      "Time Variance Authority",
+      "Sacred Timeline",
+      "Cơ quan Phương sai Thời gian"
+    ],
+    "summary": "Bộ máy giám sát nhánh thời gian, từng bảo vệ Sacred Timeline và sau đó đổi cách quản lý đa vũ trụ.",
+    "history": [
+      "He Who Remains dựng TVA sau cuộc chiến đa vũ trụ mà ông kể lại. Các nhân viên phần lớn là biến thể bị xóa ký ức. Time-Keepers là vỏ bọc cho bộ máy chỉ huy thật.",
+      "Loki năm 2012 và Sylvie lần theo TVA tới Citadel cuối thời gian. Cái chết của He Who Remains làm các nhánh phát triển, khiến Temporal Loom quá tải. Loki thay Loom bằng cách tự duy trì các nhánh.",
+      "TVA thời kỳ sau giám sát hiểm họa trong khi để các nhánh tồn tại. Paradox tự lên kế hoạch hủy Earth-10005 bằng Time Ripper; Deadpool và Wolverine phá máy, dẫn đến việc TVA can thiệp."
+    ],
+    "methods": [
+      "TemPad mở Time Door. Gậy prune và Reset Charge từng được dùng để loại bỏ người hoặc nhánh; nhiều vật thể đã bị prune tụ lại ở Void.",
+      "Bộ phận kỹ thuật của O.B. duy trì cơ sở và thiết bị. Temporal Loom và Time Ripper là hai hệ thống có nhiệm vụ khác nhau trong các câu chuyện TVA."
+    ],
+    "people": {
+      "loki": "Biến thể bị bắt, sau đó duy trì các nhánh",
+      "sylvie": "Biến thể trốn thoát và phá cơ chế của He Who Remains",
+      "mobius": "Điều tra viên TVA",
+      "ouroboros": "Kỹ sư và người viết cẩm nang",
+      "hwr": "Người dựng bộ máy TVA",
+      "paradox": "Nhân viên đứng sau Time Ripper",
+      "deadpool": "Ngăn kế hoạch đối với Earth-10005"
+    },
+    "events": [
+      "loki1",
+      "loki2",
+      "deadpool3"
+    ],
+    "sources": [
+      [
+        "Disney+ · Loki",
+        "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+      ],
+      [
+        "Disney · Hồ sơ sản xuất Loki mùa 2",
+        "https://lumiere-a.akamaihd.net/v1/documents/loki_2_project_profile_7-10-23_9f398cd9.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "ten-rings",
+    "name": "Ten Rings",
+    "fullName": "Tổ chức Thập Luân",
+    "kind": "Thế lực",
+    "scope": "Earth-616",
+    "aliases": [
+      "Thập Luân",
+      "Wenwu",
+      "Mandarin"
+    ],
+    "summary": "Mạng lưới do Xu Wenwu xây suốt nhiều thế kỷ, về sau được Xialing tiếp quản.",
+    "history": [
+      "Wenwu dùng mười chiếc vòng để mở rộng quyền lực và duy trì tuổi thọ. Sau khi gặp Ying Li và lập gia đình, ông rời xa cuộc chinh phạt trong một thời gian.",
+      "Những người mang tên Ten Rings bắt cóc Tony ở Afghanistan. Iron Man 3 cho thấy một nhân vật Mandarin giả được dựng cho kế hoạch riêng của Aldrich Killian.",
+      "Cái chết của Ying Li khiến Wenwu quay lại mạng lưới cũ. Ông chết tại Ta Lo; Shang-Chi nhận bộ vòng, còn Xialing tiếp quản cơ sở và thay đổi cách tuyển người."
+    ],
+    "methods": [
+      "Tổ chức duy trì cơ sở huấn luyện, các đơn vị tác chiến và đường dây quốc tế. Wenwu kết hợp lực lượng này với khả năng tấn công cá nhân từ bộ vòng.",
+      "Bộ vòng phóng xung lực và quay về theo điều khiển. Tín hiệu mà hiện vật phát ra trong phim mở một câu hỏi về lịch sử của chúng."
+    ],
+    "people": {
+      "wenwu": "Người sáng lập và thủ lĩnh lâu năm",
+      "xialing": "Tiếp quản mạng lưới sau Wenwu",
+      "shangchi": "Từng được huấn luyện trong tổ chức, kế thừa hiện vật",
+      "tony": "Bị một nhóm mang tên Ten Rings bắt cóc"
+    },
+    "events": [
+      "shangchi",
+      "tenrings-origin",
+      "ironman",
+      "ironman3"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Shang-Chi",
+        "https://movies.disney.com/shang-chi-and-the-legend-of-the-ten-rings"
+      ]
+    ]
+  },
+  {
+    "id": "red-room",
+    "name": "Red Room",
+    "fullName": "Chương trình Red Room",
+    "kind": "Thế lực",
+    "scope": "Earth-616",
+    "aliases": [
+      "Phòng Đỏ",
+      "Black Widow",
+      "Widows",
+      "Dreykov"
+    ],
+    "summary": "Chương trình của Dreykov đào tạo và kiểm soát các Widow để phục vụ mạng lưới tình báo.",
+    "history": [
+      "Natasha và Yelena tham gia một gia đình vỏ bọc tại Ohio trước khi bị đưa về chương trình. Natasha về sau đào thoát và tin rằng Dreykov đã chết trong nhiệm vụ Budapest.",
+      "Dreykov sống sót, chuyển chương trình vào căn cứ trên không và dùng điều kiện hóa hóa học để tăng mức kiểm soát. Antonia, con gái ông, bị biến thành Taskmaster.",
+      "Yelena tiếp xúc thuốc giải và tìm Natasha. Hai người cùng các đồng minh phá căn cứ, giải phóng những Widow ở đó và mang thuốc giải tới các đặc vụ ở nơi khác."
+    ],
+    "methods": [
+      "Đào tạo bao gồm cải trang, chiến đấu, thiện xạ và hoạt động bí mật. Chất kiểm soát và cơ chế nhận biết pheromone giúp Dreykov hạn chế việc chống lệnh trực tiếp.",
+      "Taskmaster dùng giáp và công nghệ hỗ trợ sao chép phong cách đối thủ. Thuốc giải do người trong mạng lưới mang đi phá cơ chế cưỡng chế hóa học."
+    ],
+    "people": {
+      "natasha": "Cựu Widow, tham gia phá chương trình",
+      "yelena": "Cựu Widow, phân phối thuốc giải",
+      "taskmaster": "Antonia bị Dreykov kiểm soát",
+      "alexei": "Người cha vỏ bọc trong nhiệm vụ Ohio"
+    },
+    "events": [
+      "blackwidow",
+      "thunderbolts"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Black Widow",
+        "https://movies.disney.com/black-widow"
+      ]
+    ]
+  },
+  {
+    "id": "guardians",
+    "name": "Guardians of the Galaxy",
+    "fullName": "Guardians of the Galaxy",
+    "kind": "Đội anh hùng",
+    "scope": "Không gian MCU",
+    "aliases": [
+      "Guardians",
+      "Vệ binh Dải Ngân Hà",
+      "Knowhere"
+    ],
+    "summary": "Đội liên hành tinh hình thành quanh vụ tranh giành Orb, sau này bảo vệ cộng đồng Knowhere.",
+    "history": [
+      "Quill, Gamora, Rocket và Groot gặp nhau vì Orb, rồi trốn khỏi Kyln cùng Drax. Họ ngăn Ronan dùng Power Stone hủy Xandar; Groot đầu tiên hy sinh bảo vệ đội.",
+      "Mantis và Nebula dần trở thành người thân cận. Đội đối đầu Ego và sau đó hỗ trợ cuộc chiến chống Thanos. Gamora từ năm 2014 có lựa chọn riêng và về sau sống cùng Ravagers.",
+      "Tại Knowhere, nhóm chuyển từ lính đánh thuê sang bảo vệ cộng đồng. Sau cuộc giải cứu Rocket và các đối tượng thí nghiệm của High Evolutionary, Quill giao quyền lãnh đạo cho Rocket."
+    ],
+    "methods": [
+      "Tàu vũ trụ và các vũ khí do Rocket sửa chữa hỗ trợ di chuyển, trinh sát và cứu hộ. Knowhere cung cấp nơi trú cho những người rời bỏ chiến tranh hoặc thí nghiệm.",
+      "Thành viên có xuất thân khác nhau, từ chiến binh tới kỹ sư và người cảm nhận cảm xúc. Đội thường kết hợp hiểu biết địa phương với ứng biến thay vì một cơ cấu quân sự cố định."
+    ],
+    "people": {
+      "quill": "Đồng sáng lập và cựu thủ lĩnh",
+      "gamora": "Gamora dòng chính là thành viên sáng lập",
+      "rocket": "Đồng sáng lập, chỉ huy đội hình mới",
+      "groot": "Cộng sự của Rocket và thành viên lâu năm",
+      "drax": "Đồng sáng lập, ở lại Knowhere",
+      "mantis": "Gia nhập sau cuộc đối đầu Ego",
+      "nebula": "Đồng đội và người xây dựng cộng đồng Knowhere"
+    },
+    "events": [
+      "guardians",
+      "guardians2",
+      "infinitywar",
+      "holiday",
+      "guardians3"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Guardians of the Galaxy Vol. 3",
+        "https://movies.disney.com/guardians-of-the-galaxy-vol-3"
+      ]
+    ]
+  },
+  {
+    "id": "new-avengers",
+    "name": "Thunderbolts* / New Avengers",
+    "fullName": "New Avengers",
+    "kind": "Đội anh hùng",
+    "scope": "Earth-616",
+    "aliases": [
+      "Thunderbolts",
+      "New Avengers",
+      "O.X.E.",
+      "OXE"
+    ],
+    "summary": "Đội của Yelena và các đặc vụ sống sót sau dự án Sentry, được Valentina gọi là New Avengers.",
+    "history": [
+      "Valentina bí mật hỗ trợ chương trình Sentry do O.X.E. vận hành. Các nhiệm vụ giao cho Yelena, Walker, Ghost và Taskmaster dẫn họ tới cùng một cơ sở, nơi họ gặp Bob.",
+      "Những người sống sót hợp tác với Red Guardian và Bucky. Bob trở thành Sentry, rồi Void xuất hiện và đẩy người dân vào những không gian gắn với ký ức đau đớn. Nhóm tiếp cận Bob và kéo anh ra khỏi khủng hoảng.",
+      "Valentina công bố nhóm với công chúng dưới tên New Avengers. Mối quan hệ giữa thương hiệu mới, các lựa chọn của nhóm và cơ quan từng thao túng họ vẫn là một phần câu chuyện."
+    ],
+    "methods": [
+      "Đội kết hợp kỹ năng đặc vụ, siêu chiến binh, năng lực xuyên vật thể và kinh nghiệm cứu hộ. Sentry và Void xuất phát từ dự án tăng cường có rủi ro lớn.",
+      "Vai trò công chúng của nhóm thay đổi sau cuộc khủng hoảng. Tên gọi New Avengers đề cập tới đội hình trong Thunderbolts*."
+    ],
+    "people": {
+      "yelena": "Thành viên nòng cốt, kết nối với Bob",
+      "bucky": "Thành viên cùng nhóm đối đầu Valentina",
+      "walker": "U.S. Agent, một trong các đặc vụ ở cơ sở",
+      "ghost": "Ava Starr, dùng năng lực đổi pha",
+      "alexei": "Red Guardian, tham gia giải cứu",
+      "bob": "Đối tượng Sentry và người sống sót",
+      "val": "Chủ trì dự án và công bố tên đội",
+      "taskmaster": "Đặc vụ được giao nhiệm vụ tại cơ sở"
+    },
+    "events": [
+      "thunderbolts",
+      "ffship",
+      "falcon"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Thunderbolts*",
+        "https://movies.disney.com/thunderbolts"
+      ]
+    ]
+  },
+  {
+    "id": "fantastic-four",
+    "name": "Fantastic Four",
+    "fullName": "The Fantastic Four",
+    "kind": "Đội anh hùng",
+    "scope": "Earth-828",
+    "aliases": [
+      "Bộ Tứ Siêu Đẳng",
+      "F4",
+      "Future Foundation"
+    ],
+    "summary": "Gia đình nhà thám hiểm bảo vệ Earth-828 bằng khoa học và năng lực từ một chuyến bay vũ trụ.",
+    "history": [
+      "Reed, Sue, Johnny và Ben trở thành các gương mặt công chúng sau chuyến bay. Họ kết hợp khám phá khoa học và cứu hộ, trong bối cảnh Earth-828 mang phong cách tương lai hoài cổ.",
+      "Silver Surfer báo Galactus đang đến. Khi Galactus đòi Franklin, đội phải tìm phương án bảo vệ cả Trái Đất lẫn gia đình. Việc di dời toàn hành tinh gặp trở ngại, dẫn tới kế hoạch với cổng tại New York.",
+      "Sue dùng toàn lực trong cuộc đối đầu rồi được Franklin hồi sinh. Cảnh giữa danh đề đặt gia đình trước cuộc gặp với Doctor Doom về sau."
+    ],
+    "methods": [
+      "Nhóm dùng tàu vũ trụ, Baxter Building và hệ thống cổng dịch chuyển làm nền tảng kỹ thuật. Năng lực của bốn thành viên được phối hợp với thiết bị và tổ chức cứu hộ.",
+      "Fantastic Four của Earth-828 có lịch sử riêng. Reed thuộc Illuminati ở Earth-838 xuất hiện trong một câu chuyện khác."
+    ],
+    "people": {
+      "reed": "Nhà khoa học và người điều phối kỹ thuật",
+      "sue": "Nhà ngoại giao, tạo trường lực và tàng hình",
+      "johnny": "Human Torch, cơ động trên không",
+      "ben": "Phi công, tuyến phòng thủ hạng nặng",
+      "franklin": "Con Reed và Sue, được Galactus chú ý",
+      "surfer": "Sứ giả Galactus, sau đó hỗ trợ ngăn ông"
+    },
+    "events": [
+      "ff",
+      "ffship",
+      "doomsday"
+    ],
+    "sources": [
+      [
+        "Disney Movies · The Fantastic Four: First Steps",
+        "https://movies.disney.com/the-fantastic-four-first-steps"
+      ]
+    ]
+  },
+  {
+    "id": "masters",
+    "name": "Masters of the Mystic Arts",
+    "fullName": "Các pháp sư Kamar-Taj",
+    "kind": "Hội đoàn",
+    "scope": "Earth-616",
+    "aliases": [
+      "Kamar-Taj",
+      "Sanctum",
+      "Sorcerer Supreme",
+      "Pháp sư"
+    ],
+    "summary": "Các pháp sư Kamar-Taj bảo vệ Trái Đất trước hiểm họa từ chiều không gian khác.",
+    "history": [
+      "Ancient One huấn luyện nhiều thế hệ và giám sát mạng Sanctum. Kaecilius quay lưng lại với bà, tìm cách mở đường cho Dormammu bằng cách tấn công các điểm phòng thủ.",
+      "Strange bảo vệ Sanctum New York và thương lượng với Dormammu qua vòng lặp thời gian. Sau đó các pháp sư hỗ trợ trận chiến chống Thanos bằng mạng cổng.",
+      "Wong giữ vai trò Sorcerer Supreme trong giai đoạn Strange biến mất. Kamar-Taj bị tấn công khi che chở America Chavez; sau trận chiến, America bắt đầu học phép tại đây."
+    ],
+    "methods": [
+      "Sling Ring mở cổng, Mirror Dimension giúp cô lập không gian chiến đấu và rune phục vụ phòng thủ. Học viên cần rèn kỹ thuật, tập trung và hiểu hậu quả của từng loại phép.",
+      "Kamar-Taj giữ thư viện và hiện vật. Sanctum New York, London và Hong Kong từng tạo tuyến phòng thủ chống Dark Dimension."
+    ],
+    "people": {
+      "ancient": "Người đứng đầu Kamar-Taj trước Strange và Wong",
+      "strange": "Pháp sư bảo vệ Sanctum New York",
+      "wong": "Sorcerer Supreme, điều phối phòng thủ",
+      "mordo": "Cựu thành viên và người hướng dẫn Strange",
+      "america": "Học viên sau biến cố đa vũ trụ"
+    },
+    "events": [
+      "strange",
+      "infinitywar",
+      "endgame",
+      "strange2"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Doctor Strange",
+        "https://movies.disney.com/doctor-strange"
+      ],
+      [
+        "Disney Movies · Multiverse of Madness",
+        "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness"
+      ]
+    ]
+  },
+  {
+    "id": "damage-control",
+    "name": "Damage Control",
+    "fullName": "Department of Damage Control",
+    "kind": "Cơ quan",
+    "scope": "Earth-616",
+    "aliases": [
+      "DODC",
+      "D.O.D.C.",
+      "Dọn dẹp hậu chiến"
+    ],
+    "summary": "Cơ quan Mỹ thu hồi công nghệ sau các trận chiến và điều tra người có năng lực.",
+    "history": [
+      "Sau trận New York, cơ quan tiếp quản việc thu hồi mảnh vỡ Chitauri có Stark hỗ trợ. Nhóm Adrian Toomes mất hợp đồng và giữ lại công nghệ để buôn lậu.",
+      "Damage Control điều tra Peter sau vụ Mysterio, rồi truy đuổi Kamala tại Jersey City. Loạt Ms. Marvel cho thấy cách truy bắt có thể ảnh hưởng tới học sinh, hàng xóm và cộng đồng xung quanh.",
+      "Trong Brand New Day, cuộc tìm kiếm Sara của Jean Grey đưa cô tới các cơ sở của Damage Control. Điều kiện giam giữ và cách cơ quan xử lý người có năng lực trở thành một phần xung đột."
+    ],
+    "methods": [
+      "Cơ quan lập vùng phong tỏa, thu hồi hiện vật và vận hành nơi giam giữ hoặc thẩm vấn. Đặc vụ dùng thiết bị giám sát, drone và lực lượng can thiệp.",
+      "Hoạt động trải từ xử lý vật liệu Chitauri đến điều tra các cá nhân có năng lực, nên mỗi vụ có quy mô và mục tiêu khác nhau."
+    ],
+    "people": {
+      "vulture": "Mất hợp đồng thu hồi, phát triển đường dây buôn lậu",
+      "peter": "Từng bị điều tra sau vụ Mysterio",
+      "kamala": "Bị truy đuổi tại Jersey City",
+      "jeanmcu": "Tìm chị gái qua các cơ sở của cơ quan",
+      "simon": "Bị cơ quan chú ý vì năng lực"
+    },
+    "events": [
+      "homecoming",
+      "nowayhome",
+      "msmarvel",
+      "wonderman",
+      "brandnewday"
+    ],
+    "sources": [
+      [
+        "Sony Pictures · Spider-Man: Homecoming",
+        "https://www.sonypictures.com/movies/spidermanhomecoming"
+      ],
+      [
+        "SYFY · Jean Grey và Damage Control trong Brand New Day",
+        "https://www.syfy.com/syfy-wire/sadie-sink-spider-man-brand-new-day-mystery-character-explained"
+      ]
+    ]
+  },
+  {
+    "id": "saber",
+    "name": "S.A.B.E.R.",
+    "fullName": "Strategic Aerospace Biophysics and Exolinguistic Response",
+    "kind": "Cơ quan",
+    "scope": "Quỹ đạo Trái Đất",
+    "aliases": [
+      "SABER",
+      "Trạm không gian",
+      "Nick Fury"
+    ],
+    "summary": "Trạm và chương trình của Nick Fury chuyên theo dõi hiện tượng ngoài không gian.",
+    "history": [
+      "Cuối Far From Home cho thấy Fury thật làm việc ngoài không gian trong khi Talos thay ông trên Trái Đất. Công việc quỹ đạo của Fury trở thành một phần rõ hơn trong các câu chuyện sau.",
+      "Sau cuộc khủng hoảng Skrull, Fury quay lại hoạt động ngoài Trái Đất. Trong The Marvels, ông làm việc từ trạm S.A.B.E.R. cùng Monica khi cổng không gian trở nên bất thường.",
+      "Sự cố liên kết Monica, Carol và Kamala nhanh chóng vượt khỏi nhiệm vụ khảo sát thông thường. Trạm hỗ trợ liên lạc, tập hợp người và sơ tán khi hậu quả lan tới quỹ đạo."
+    ],
+    "methods": [
+      "Trạm cung cấp phòng thí nghiệm, thiết bị khảo sát, liên lạc tầm xa và hậu cần cho các nhiệm vụ ngoài Trái Đất.",
+      "S.A.B.E.R. xử lý hiện tượng hàng không vũ trụ và tiếp xúc liên loài. S.W.O.R.D. là nơi Monica từng làm việc và được giới thiệu qua vụ Westview."
+    ],
+    "people": {
+      "fury": "Điều phối trên trạm",
+      "monica": "Khảo sát và ứng phó với bất thường năng lượng",
+      "carol": "Đồng minh ngoài không gian",
+      "kamala": "Phối hợp với Carol và Monica trong The Marvels"
+    },
+    "events": [
+      "marvels",
+      "farfromhome",
+      "secretinvasion"
+    ],
+    "sources": [
+      [
+        "Disney+ · The Marvels",
+        "https://www.disneyplus.com/browse/entity-75c90eca-8969-4edb-ac1a-7165cff2671c"
+      ],
+      [
+        "Disney Books · Tư liệu The Marvels",
+        "https://books.disney.com/content/uploads/2023/08/TheMarvels-ActivityKit-6622-FINAL2.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "dora-milaje",
+    "name": "Dora Milaje",
+    "fullName": "Dora Milaje",
+    "kind": "Hội đoàn",
+    "scope": "Wakanda · Earth-616",
+    "aliases": [
+      "Dora",
+      "Đội cận vệ Wakanda",
+      "Midnight Angels"
+    ],
+    "summary": "Đội cận vệ tinh nhuệ của Wakanda, dùng thương Vibranium và bảo vệ hoàng gia.",
+    "history": [
+      "Dora hộ tống T’Challa trong các nhiệm vụ và đứng trước lựa chọn khi Killmonger đoạt ngôi. Okoye ưu tiên nghĩa vụ với vương quyền trước khi đội quay lại bảo vệ Wakanda trước kế hoạch của Killmonger.",
+      "Khi Thanos tấn công Wakanda, Dora giữ tuyến phòng thủ mặt đất cùng các lực lượng khác. Sau đó Ayo và đồng đội tham gia truy đuổi Zemo tại châu Âu.",
+      "Trong khủng hoảng Talokan, Okoye bị cách chức sau nhiệm vụ thất bại. Cô và Aneka dùng giáp Midnight Angel để tham gia chiến đấu trong một vai trò mới."
+    ],
+    "methods": [
+      "Dora dùng thương Vibranium, chiến đấu theo đội hình và huấn luyện kỹ về cận chiến. Họ cũng thực hiện nhiệm vụ hộ tống và bảo vệ các mục tiêu ngoại giao.",
+      "Giáp Midnight Angel bổ sung khả năng thích nghi với nhiệm vụ dưới nước. War Dogs là mạng lưới hoạt động bí mật của Wakanda với nhiệm vụ khác."
+    ],
+    "people": {
+      "okoye": "Từng chỉ huy Dora Milaje",
+      "tchalla": "Quốc vương được đội bảo vệ",
+      "shuri": "Lãnh đạo Wakanda trong khủng hoảng Talokan",
+      "killmonger": "Thách thức lòng trung thành của đội qua việc đoạt ngôi"
+    },
+    "events": [
+      "blackpanther",
+      "infinitywar",
+      "falcon",
+      "wakandaforever"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Black Panther: Wakanda Forever",
+        "https://movies.disney.com/black-panther-wakanda-forever"
+      ]
+    ]
+  },
+  {
+    "id": "illuminati",
+    "name": "Illuminati",
+    "fullName": "Illuminati của Earth-838",
+    "kind": "Hội đoàn",
+    "scope": "Earth-838",
+    "aliases": [
+      "Hội Illuminati",
+      "Incursion"
+    ],
+    "summary": "Hội kín của Earth-838 ra quyết định về Incursion và những hiểm họa đa vũ trụ.",
+    "history": [
+      "Khi đối đầu Thanos, Strange bản địa dùng Darkhold để dò các thực tại và gây ra một Incursion. Illuminati dùng Book of Vishanti để chiến thắng rồi quyết định kết liễu ông.",
+      "Hội bắt giữ Strange từ Earth-616 và America để đánh giá nguy cơ mới. Mordo điều hành cuộc thẩm vấn, trong khi Charles cung cấp thêm bối cảnh và chỉ đường cho Strange.",
+      "Scarlet Witch nhập vào Wanda bản địa rồi tấn công trụ sở. Nhiều thành viên thiệt mạng trong trận, nhưng phim để ngỏ tương lai của Earth-838."
+    ],
+    "methods": [
+      "Robot Ultron của Earth-838 làm nhiệm vụ canh gác và áp giải. Hội kết hợp công nghệ, huyền thuật và năng lực tăng cường của các thành viên.",
+      "Thành viên thuộc những nhóm khác nhau như Fantastic Four, X-Men và Inhumans ở Earth-838. Quyết định trong phim gắn với lịch sử đa vũ trụ của chính họ."
+    ],
+    "people": {
+      "reed838": "Thành viên, nhà khoa học Fantastic Four",
+      "xavier838": "Thành viên, cố giải thoát tâm trí Wanda bản địa",
+      "blackbolt": "Thành viên, dùng giọng nói làm vũ khí",
+      "mordo": "Phiên bản Earth-838, thành viên và người giám sát",
+      "carter": "Biến thể Earth-838 thuộc hội"
+    },
+    "events": [
+      "strange2"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Multiverse of Madness",
+        "https://movies.disney.com/doctor-strange-in-the-multiverse-of-madness"
+      ]
+    ]
+  },
+  {
+    "id": "eternals",
+    "name": "Eternals",
+    "fullName": "Các Eternal của Trái Đất",
+    "kind": "Đội anh hùng",
+    "scope": "Earth-616",
+    "aliases": [
+      "Eternals",
+      "Celestial",
+      "Emergence",
+      "Tiamut"
+    ],
+    "summary": "Nhóm do Celestial cử đi chống Deviants, rồi tự chọn số phận của Trái Đất trước Emergence.",
+    "history": [
+      "Ajak dẫn Eternals đến Trái Đất để chống Deviants. Arishem giấu phần lớn họ mục tiêu nuôi dưỡng Tiamut qua sự phát triển của sự sống thông minh.",
+      "Sau khi nạn nhân cú búng tay trở lại, quá trình Emergence tiếp tục. Cái chết Ajak khiến Sersi trở thành người liên lạc với Arishem và biết sự thật về nhiệm vụ.",
+      "Sersi cùng một phần nhóm chọn ngăn Tiamut. Ikaris phản đối, và Arishem sau đó đưa một số người đi để xét lại ký ức của họ trước khi phán quyết."
+    ],
+    "methods": [
+      "Mỗi thành viên có năng lực chuyên biệt như chuyển hóa vật chất, bay, tạo ảo ảnh hoặc chế tạo công nghệ. Uni-Mind cho phép liên kết và khuếch đại năng lượng khi cần.",
+      "Domo là tàu của nhóm. Mệnh lệnh tránh can thiệp vào xung đột con người trừ khi có Deviants định hình cách họ hoạt động qua lịch sử."
+    ],
+    "people": {
+      "arishem": "Celestial giao nhiệm vụ",
+      "ersi": "Lãnh đạo nhóm chống Emergence",
+      "ikaris": "Thành viên trung thành với mệnh lệnh Arishem"
+    },
+    "events": [
+      "eternals",
+      "eternals-origin"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Eternals",
+        "https://movies.disney.com/eternals"
+      ]
+    ]
+  },
+  {
+    "id": "ravagers",
+    "name": "Ravagers",
+    "fullName": "Các băng Ravager",
+    "kind": "Hội đoàn",
+    "scope": "Không gian MCU",
+    "aliases": [
+      "Ravager",
+      "Yondu",
+      "Stakar"
+    ],
+    "summary": "Các băng làm hợp đồng ngoài không gian, với thủ lĩnh riêng và một bộ quy tắc chung.",
+    "history": [
+      "Yondu từng bị các Ravager khác loại trừ vì chuyển trẻ em cho Ego. Ông bắt Quill theo hợp đồng rồi giữ cậu lại và nuôi trong nhóm của mình.",
+      "Các phi vụ quanh Orb làm quan hệ Quill và Yondu thay đổi. Sau cuộc nổi loạn trong Vol. 2, Yondu hy sinh để cứu Quill. Các băng Ravager trở lại tiễn ông theo nghi lễ của họ.",
+      "Gamora từ năm 2014 đi cùng một nhóm Ravager sau biến cố Endgame. Cô có đồng đội và trách nhiệm riêng khi gặp lại Guardians trong Vol. 3."
+    ],
+    "methods": [
+      "Các băng dùng tàu, kho hàng và mạng lưới cảng vô luật để hoạt động. Tên Ravagers chỉ cộng đồng nhiều nhóm, với các thủ lĩnh như Yondu và Stakar.",
+      "Quy tắc của họ đặt giới hạn cho một số loại hợp đồng. Yondu và Kraglin sử dụng mũi tên Yaka điều khiển bằng tiếng huýt sáo."
+    ],
+    "people": {
+      "yondu": "Cựu thủ lĩnh một nhóm Ravager, nuôi Quill",
+      "quill": "Lớn lên trong băng Yondu",
+      "gamora": "Gamora từ năm 2014 gia nhập một nhóm Ravager"
+    },
+    "events": [
+      "guardians2",
+      "guardians",
+      "guardians3"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Guardians of the Galaxy Vol. 2",
+        "https://movies.disney.com/guardians-of-the-galaxy-vol-2"
+      ],
+      [
+        "Disney Movies · Guardians of the Galaxy Vol. 3",
+        "https://movies.disney.com/guardians-of-the-galaxy-vol-3"
+      ]
+    ]
+  },
+  {
+    "id": "black-order",
+    "name": "Black Order",
+    "fullName": "Children of Thanos",
+    "kind": "Thế lực",
+    "scope": "Không gian MCU",
+    "aliases": [
+      "Black Order",
+      "Children of Thanos",
+      "Ebony Maw",
+      "Proxima Midnight"
+    ],
+    "summary": "Bốn chỉ huy tinh nhuệ của Thanos, trực tiếp săn tìm các Viên đá Vô cực ở Trái Đất.",
+    "history": [
+      "Sau khi Thanos lấy Space Stone, Maw và Cull đến New York để bắt Strange vì Time Stone. Proxima và Corvus truy tìm Vision để thu hồi Mind Stone.",
+      "Các cuộc tấn công dẫn tới mặt trận Wakanda, nơi nhóm phối hợp quân Outriders. Kế hoạch của Thanos tiếp tục dù các chỉ huy lần lượt bị chặn hoặc tiêu diệt.",
+      "Phiên bản năm 2014 của lực lượng Thanos đi theo ông tới tương lai trong Endgame và bị đánh bại trong trận hợp lực cuối cùng."
+    ],
+    "methods": [
+      "Maw dùng năng lực điều khiển vật thể, Cull dựa vào thể lực và vũ khí hạng nặng, còn Proxima và Corvus sử dụng vũ khí cận chiến chuyên dụng.",
+      "Hạm đội cho phép Thanos chia nhiệm vụ giữa nhiều hành tinh. Những chỉ huy trên dẫn dắt lực lượng chiến đấu, bao gồm Outriders ở mặt trận Wakanda."
+    ],
+    "people": {
+      "thanos": "Người chỉ huy cuộc săn Viên đá",
+      "vision": "Mục tiêu vì giữ Mind Stone",
+      "strange": "Mục tiêu vì giữ Time Stone",
+      "gamora": "Từng bị Thanos nuôi và huấn luyện, sau đó chống ông",
+      "nebula": "Từng bị Thanos kiểm soát, sau đó chống ông"
+    },
+    "events": [
+      "infinitywar",
+      "endgame"
+    ],
+    "sources": [
+      [
+        "Disney Movies · Avengers: Infinity War",
+        "https://movies.disney.com/avengers-infinity-war"
+      ],
+      [
+        "Disney Movies · Avengers: Endgame",
+        "https://movies.disney.com/avengers-endgame"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+# id|alias|real name|actor|universe|team|powers|bio|status
+tony|Iron Man|Tony Stark|Robert Downey Jr.|Earth-616|Avengers|Giáp công nghệ, trí tuệ kỹ thuật|Từ nhà sản xuất vũ khí trở thành người bảo vệ Trái Đất. Tạo Ultron cùng Bruce, chia rẽ với Steve rồi chế tạo công nghệ Time Heist.|Hy sinh trong Endgame; không đồng nhất với Doom.
+steve|Captain America|Steve Rogers|Chris Evans|Earth-616|Avengers|Huyết thanh siêu chiến binh, khiên Vibranium|Tình nguyện tham gia thí nghiệm năm 1943, trở thành biểu tượng của Avengers. Chống HYDRA, từ chối Hiệp định Sokovia, trả đá về quá khứ.|Trao khiên cho Sam; trở lại trong Doomsday được xác nhận.
+thor|Thor|Thor Odinson|Chris Hemsworth|Earth-616|Avengers / Asgard|Sấm sét, Mjolnir, Stormbreaker|Con Odin, trải qua lưu đày, mất gia đình và Asgard. Sau Gorr, anh nhận nuôi Love.|Còn sống; Doomsday xác nhận.
+bruce|Hulk|Bruce Banner|Mark Ruffalo|Earth-616|Avengers|Sức mạnh gamma, trí tuệ khoa học|Nhà khoa học biến đổi thành Hulk, góp phần tạo Vision và hồi sinh nạn nhân cú búng tay. Sau này trở thành Smart Hulk.|Cầu nối gamma; Doom tiếp cận trong Encore.
+natasha|Black Widow|Natasha Romanoff|Scarlett Johansson|Earth-616|Avengers|Gián điệp, võ thuật|Cựu sát thủ Red Room, trở thành Avengers. Giải phóng các Widow cùng Yelena và duy trì đội hậu Blip.|Hy sinh tại Vormir.
+clint|Hawkeye|Clint Barton|Jeremy Renner|Earth-616|Avengers|Bắn cung, chiến thuật|Thành viên Avengers ban đầu, trở thành Ronin trong Blip và trở lại vì gia đình. Hướng dẫn Kate Bishop.|Còn sống.
+loki|Loki|Loki Laufeyson|Tom Hiddleston|Earth-616 / nhánh 2012|Asgard / TVA|Ảo thuật, Time Slipping, huyền thuật|Loki chính tấn công New York rồi chết dưới tay Thanos. Biến thể 2012 bị TVA bắt, thay đổi tổ chức và cứu các nhánh thời gian.|Biến thể 2012 duy trì các dòng thời gian; Doomsday xác nhận.
+thanos|Thanos|Thanos|Josh Brolin|Earth-616 / nhánh 2014|Black Order|Sức mạnh thể chất, Infinity Gauntlet|Titan theo đuổi ý tưởng giảm một nửa sinh vật sống. Thu thập sáu viên đá, sau đó phiên bản 2014 tấn công Avengers.|Hai phiên bản đối đầu Avengers đã chết.
+wanda|Scarlet Witch|Wanda Maximoff|Elizabeth Olsen|Earth-616|Avengers / Huyền thuật|Chaos Magic, thay đổi thực tại, thần giao cách cảm|Mất Pietro và Vision, tạo Hex Westview rồi nghiên cứu Darkhold. Tấn công Illuminati, phá hủy Darkhold; câu chuyện tiếp nối trong VisionQuest.|Số phận sau Wundagore được mở lại trong VisionQuest; vai trò Doomsday chưa mặc định.
+vision|Vision / White Vision|Vision|Paul Bettany|Earth-616|Avengers|Vibranium, xuyên vật thể, năng lượng|Ra đời từ cơ thể tổng hợp và Mind Stone; Vision gốc chết ở Wakanda. White Vision được S.W.O.R.D. tái tạo và khôi phục ký ức.|White Vision tồn tại; phân biệt Vision gốc và Hex Vision.
+strange|Doctor Strange|Stephen Strange|Benedict Cumberbatch|Earth-616|Masters of the Mystic Arts|Phép thuật, cổng không gian, di vật|Từ bác sĩ phẫu thuật thành pháp sư. Dùng Time Stone đối đầu Dormammu, sau đó gặp America Chavez và hiểm họa Incursion.|Clea yêu cầu giúp khắc phục Incursion.
+sam|Captain America / Falcon|Sam Wilson|Anthony Mackie|Earth-616|Avengers|Cánh bay, khiên, chiến thuật|Cựu quân nhân hỗ trợ Steve chống HYDRA. Tiếp nhận chiếc khiên và trở thành Captain America theo lựa chọn của mình.|Còn sống; Doomsday xác nhận.
+bucky|Winter Soldier|James Buchanan Barnes|Sebastian Stan|Earth-616|New Avengers|Cánh tay Vibranium, huyết thanh|Bạn thân Steve, bị HYDRA biến thành sát thủ. Sau khi được giải tẩy não, cố sửa chữa hậu quả trong quá khứ.|New Avengers; Doomsday xác nhận.
+carol|Captain Marvel|Carol Danvers|Brie Larson|Earth-616|Avengers|Năng lượng photon, bay, sức mạnh|Sức mạnh từ động cơ Tesseract, từng bị Kree kiểm soát. Giúp Skrull và Avengers, sau đó hợp tác Monica và Kamala.|Còn sống theo The Marvels.
+peter|Spider-Man|Peter Parker|Tom Holland|Earth-616|Anh hùng độc lập|Giác quan nhện, tơ, bám tường|Được Tony dìu dắt, trải qua Blip và mất dì May. Chấp nhận bị cả thế giới quên danh tính Peter.|Tiếp tục trong Brand New Day.
+scott|Ant-Man|Scott Lang|Paul Rudd|Earth-616|Avengers|Hạt Pym, thu nhỏ/phóng to|Cựu kỹ sư điện tử và người cha của Cassie. Thoát Quantum Realm và đề xuất Time Heist, sau đó đối đầu Kang.|Doomsday xác nhận.
+hope|Wasp|Hope van Dyne|Evangeline Lilly|Earth-616|Gia đình Pym|Thu nhỏ, bay, năng lượng|Con Hank và Janet, chiến đấu bằng công nghệ Wasp, giải cứu mẹ và đồng hành Scott.|Còn sống.
+shuri|Black Panther|Shuri|Letitia Wright|Earth-616|Wakanda|Công nghệ, Tâm hình thảo|Em gái T'Challa, thiên tài Wakanda, kế nhiệm Black Panther sau mất mát gia đình và đối đầu Talokan.|Doomsday xác nhận.
+tchalla|Black Panther|T'Challa|Chadwick Boseman|Earth-616|Wakanda|Vibranium, Tâm hình thảo|Kế nhiệm T'Chaka, đánh bại Killmonger, giúp Avengers chống Thanos.|Qua đời trước Wakanda Forever.
+namor|Namor|K'uk'ulkan|Tenoch Huerta Mejía|Earth-616|Talokan|Bay, sống dưới nước, sức mạnh|Vua Talokan, một dị nhân sở hữu khả năng bay và chiến đấu dưới nước; bảo vệ quốc gia bí mật.|Hòa ước với Wakanda; Doomsday xác nhận.
+mbaku|M'Baku|M'Baku|Winston Duke|Earth-616|Jabari / Wakanda|Chiến đấu, lãnh đạo|Thủ lĩnh Jabari, cứu T'Challa và hỗ trợ Shuri trong xung đột Talokan.|Doomsday xác nhận.
+shangchi|Shang-Chi|Xu Shang-Chi|Simu Liu|Earth-616|Anh hùng độc lập|Võ thuật, Thập Luân|Con Wenwu, thoát khỏi tổ chức sát thủ rồi trở lại bảo vệ Ta Lo và kế thừa Thập Luân.|Doomsday xác nhận; nguồn gốc tín hiệu chưa rõ.
+yelena|Black Widow|Yelena Belova|Florence Pugh|Earth-616|New Avengers|Gián điệp, võ thuật|Em gái nuôi Natasha, được giải thoát Red Room, đối diện cái chết Natasha rồi tập hợp New Avengers.|Doomsday xác nhận.
+bob|Sentry / Void|Robert Reynolds|Lewis Pullman|Earth-616|New Avengers|Bay, sức mạnh vượt trội, Void|Đối tượng thí nghiệm tạo siêu nhân, mang khía cạnh Void gắn với sang chấn. Nhóm Yelena giúp Bob vượt qua khủng hoảng.|Doomsday xác nhận.
+walker|U.S. Agent|John Walker|Wyatt Russell|Earth-616|New Avengers|Huyết thanh, khiên|Từng được chọn làm Captain America; mất danh hiệu sau khi giết người công khai rồi được Valentina tuyển.|Doomsday xác nhận.
+alexei|Red Guardian|Alexei Shostakov|David Harbour|Earth-616|New Avengers|Huyết thanh, thể lực|Siêu chiến binh Liên Xô, cha nuôi Natasha và Yelena. Tham gia nhóm New Avengers.|Doomsday xác nhận.
+ghost|Ghost|Ava Starr|Hannah John-Kamen|Earth-616|New Avengers|Xuyên vật thể, tàng hình tương đối|Tai nạn lượng tử khiến trạng thái phân tử bất ổn. Janet từng giúp cô, sau đó Ava gia nhập nhóm Yelena.|Doomsday xác nhận.
+reed|Mister Fantastic|Reed Richards|Pedro Pascal|Earth-828|Fantastic Four|Co giãn cơ thể, khoa học|Thiên tài đứng đầu Fantastic Four, chồng Sue và cha Franklin. Đối đầu Galactus để bảo vệ gia đình và Trái Đất.|Doomsday xác nhận.
+sue|Invisible Woman|Sue Storm|Vanessa Kirby|Earth-828|Fantastic Four|Tàng hình, trường lực|Trụ cột gia đình Fantastic Four. Đối đầu Galactus, được Franklin hồi sinh sau trận chiến.|Doomsday xác nhận.
+johnny|Human Torch|Johnny Storm|Joseph Quinn|Earth-828|Fantastic Four|Lửa, bay|Em trai Sue, sử dụng lửa và tìm cách hiểu Silver Surfer khi Galactus đe dọa hành tinh.|Doomsday xác nhận.
+ben|The Thing|Ben Grimm|Ebon Moss-Bachrach|Earth-828|Fantastic Four|Cơ thể đá, siêu sức mạnh|Bạn của Reed, thay đổi hình dạng sau chuyến bay vũ trụ. Thành viên bảo vệ gia đình Fantastic Four.|Doomsday xác nhận.
+franklin|Franklin Richards|Franklin Richards|—|Earth-828|Fantastic Four|Năng lực chưa được định lượng, hồi sinh|Con Reed và Sue; Galactus quan tâm tới sức mạnh của cậu. Doom xuất hiện bên cậu trong cảnh giữa danh đề.|Tiềm năng lớn; không áp toàn bộ năng lực comics vào MCU.
+doom|Doctor Doom|Victor von Doom (nguyên tác)|Robert Downey Jr.|Chưa xác định đầy đủ|Phản diện|Giáp, khoa học và phép thuật trong comics|Đối thủ của Reed trong nguyên tác. MCU hé lộ Doom bên Franklin và các cảnh Encore, VisionQuest. Cùng diễn viên Tony không đồng nghĩa cùng nhân vật.|Phản diện Doomsday đã xác nhận; nguồn gốc điện ảnh còn bí ẩn.
+xavier|Professor X|Charles Xavier|Patrick Stewart / James McAvoy|Fox X-Men|X-Men|Thần giao cách cảm|Sáng lập trường dị nhân, theo đuổi chung sống hòa bình. Quan hệ với Magneto vừa là bạn vừa là đối thủ; lịch sử thay đổi trong Days of Future Past.|Patrick Stewart trở lại Doomsday; nhánh cụ thể chưa rõ.
+magneto|Magneto|Erik Lehnsherr|Ian McKellen / Michael Fassbender|Fox X-Men|Brotherhood / X-Men|Điều khiển kim loại, từ trường|Sống sót sau Holocaust, tin dị nhân cần tự bảo vệ bằng sức mạnh. Nhiều lần hợp tác lẫn đối đầu Charles.|Ian McKellen trở lại Doomsday.
+cyclops|Cyclops|Scott Summers|James Marsden / Tye Sheridan|Fox X-Men|X-Men|Tia năng lượng từ mắt|Thủ lĩnh chiến trường X-Men, có quan hệ với Jean. Số phận thay đổi sau Days of Future Past.|James Marsden trở lại Doomsday.
+beast|Beast|Hank McCoy|Kelsey Grammer / Nicholas Hoult|Fox X-Men / thực tại The Marvels chưa rõ|X-Men|Trí tuệ, nhanh nhẹn, sức mạnh|Nhà khoa học dị nhân, góp phần thành lập X-Men. Biến thể do Grammer thủ vai xuất hiện cuối The Marvels.|Kelsey Grammer trở lại Doomsday.
+mystique|Mystique|Raven Darkhölme|Rebecca Romijn / Jennifer Lawrence|Fox X-Men|Brotherhood / X-Men|Biến hình|Lựa chọn của Raven ở 1973 là điểm quyết định tương lai Sentinel. Từng gần gũi Charles và Erik.|Rebecca Romijn trở lại Doomsday.
+nightcrawler|Nightcrawler|Kurt Wagner|Alan Cumming / Kodi Smit-McPhee|Fox X-Men|X-Men|Dịch chuyển tức thời|Dị nhân có ngoại hình đặc biệt, xuất hiện nổi bật trong X2, có bản trẻ ở dòng thay đổi.|Alan Cumming trở lại Doomsday.
+gambit|Gambit|Remy LeBeau|Channing Tatum|Void / chưa rõ quê hương|X-Men / Kháng cự Void|Tích năng lượng vào vật thể|Xuất hiện trong Deadpool & Wolverine như một thành viên kháng cự. Phân biệt bản Taylor Kitsch trong Origins.|Channing Tatum trở lại Doomsday.
+wolverine|Wolverine|James Logan Howlett|Hugh Jackman|Fox / nhiều thực tại|X-Men|Hồi phục, móng vuốt Adamantium|Trải qua Weapon X, gia nhập X-Men, thay đổi lịch sử năm 1973. Logan 2029 hy sinh; Wolverine mới đến Earth-10005.|Biến thể mới còn sống; không gộp các biến thể.
+deadpool|Deadpool|Wade Wilson|Ryan Reynolds|Earth-10005|X-Force / độc lập|Hồi phục, võ thuật|Cựu lính đánh thuê, tham gia thí nghiệm chữa ung thư. Dùng thiết bị thời gian và chống Paradox để cứu thế giới.|Còn sống; vai trò Doomsday không mặc định.
+jean|Phoenix|Jean Grey|Famke Janssen / Sophie Turner|Fox X-Men|X-Men|Telepathy, telekinesis, Phoenix|Có hai diễn biến Phoenix khác nhau giữa dòng gốc và dòng thay đổi. Là người quan trọng đối với Scott và Logan.|Số phận phụ thuộc nhánh; khác Jean MCU.
+peggy|Agent Carter|Peggy Carter|Hayley Atwell|Earth-616|SSR / S.H.I.E.L.D.|Chiến thuật, tình báo|Đồng đội và người yêu Steve thời chiến; đặt nền móng S.H.I.E.L.D. Steve quay lại sống cùng cô.|Doomsday xác nhận Peggy; khác Captain Carter.
+fury|Nick Fury|Nicholas Fury|Samuel L. Jackson|Earth-616|S.H.I.E.L.D.|Tình báo, lãnh đạo|Gặp Carol năm 1995, lập Avengers Initiative; sau HYDRA tiếp tục hoạt động bí mật.|Còn sống.
+pepper|Rescue|Virginia Pepper Potts|Gwyneth Paltrow|Earth-616|Stark Industries|Giáp Rescue, quản trị|Lãnh đạo Stark Industries, vợ Tony và mẹ Morgan. Tham chiến Endgame.|Còn sống.
+rhodey|War Machine|James Rhodes|Don Cheadle|Earth-616|Avengers|Giáp chiến đấu|Bạn Tony, quân nhân sử dụng giáp War Machine. Bị thương trong Civil War; từng bị Skrull thay thế.|Được giải cứu trong Secret Invasion.
+redskull|Red Skull|Johann Schmidt|Hugo Weaving / Ross Marquand|Earth-616|HYDRA|Huyết thanh, khoa học|Thủ lĩnh HYDRA bị Tesseract đưa tới Vormir, trở thành người hướng dẫn lấy Soul Stone.|Số phận sau khi đá được lấy chưa rõ.
+howard|Howard Stark|Howard Stark|Dominic Cooper / John Slattery|Earth-616|SSR / Stark Industries|Kỹ thuật|Giúp tạo Captain America, tìm Tesseract và để lại di sản công nghệ cho Tony.|Bị Winter Soldier sát hại năm 1991.
+odin|Odin|Odin Borson|Anthony Hopkins|Earth-616|Asgard|Odinforce, huyền thuật|Vua Asgard, cha Thor, cha nuôi Loki; từng phong ấn Hela.|Qua đời trong Ragnarok.
+hela|Hela|Hela Odinsdottir|Cate Blanchett|Earth-616|Asgard|Vũ khí huyền thuật, sức mạnh|Con đầu Odin, từng cùng cha chinh phục các cõi. Trở lại chiếm Asgard.|Bị Surtur đánh bại; số phận chưa tái xác nhận.
+jane|Mighty Thor|Jane Foster|Natalie Portman|Earth-616|Asgard / khoa học|Mjolnir khi được chọn|Nhà vật lý gặp Thor, từng mang Aether. Trở thành Mighty Thor trong lúc mắc ung thư.|Qua đời, xuất hiện tại Valhalla.
+valkyrie|Valkyrie|Brunnhilde|Tessa Thompson|Earth-616|New Asgard|Chiến đấu, sức mạnh Asgard|Cựu chiến binh sống trên Sakaar, giúp Thor cứu người dân Asgard.|Lãnh đạo New Asgard.
+quill|Star-Lord|Peter Quill|Chris Pratt|Earth-616|Guardians|Vũ khí, chiến thuật|Con người được Yondu nuôi, con Ego. Lập Guardians, mất Gamora rồi trở về Trái Đất.|Còn sống.
+gamora|Gamora|Gamora|Zoe Saldaña|Earth-616 / nhánh 2014|Guardians / Ravagers|Chiến đấu|Con nuôi Thanos, phản bội hắn. Bản gốc chết ở Vormir; bản 2014 tới năm 2023.|Biến thể 2014 còn sống.
+rocket|Rocket|Rocket Raccoon|Bradley Cooper (giọng)|Earth-616|Guardians|Cơ khí, vũ khí|Sinh vật bị High Evolutionary thí nghiệm; tìm được gia đình trong Guardians.|Lãnh đạo Guardians mới.
+groot|Groot|Groot|Vin Diesel (giọng)|Earth-616|Guardians|Cơ thể thực vật, tái tạo|Groot gốc hy sinh bảo vệ nhóm; thế hệ Groot tiếp theo tiếp tục hành trình.|Groot trẻ trưởng thành trong Guardians mới.
+drax|Drax|Drax|Dave Bautista|Earth-616|Guardians|Sức mạnh|Mất gia đình vì Ronan, gia nhập Guardians và sau đó chăm sóc trẻ em được giải cứu.|Ở Knowhere.
+mantis|Mantis|Mantis|Pom Klementieff|Earth-616|Guardians|Cảm nhận, tác động cảm xúc|Được Ego nuôi dưỡng; giúp nhóm đánh bại Ego và tiết lộ quan hệ chị em với Quill.|Rời nhóm để tự khám phá.
+nebula|Nebula|Nebula|Karen Gillan|Earth-616|Guardians|Cơ thể cơ khí, chiến đấu|Con nuôi Thanos, từng đối đầu Gamora rồi trở thành đồng đội Avengers.|Ở Knowhere.
+collector|The Collector|Taneleer Tivan|Benicio del Toro|Earth-616|Knowhere|Sưu tập cổ vật|Giữ Reality Stone cho tới khi Thanos đến; có kiến thức về các Viên đá Vô cực.|Số phận sau đó không phải trọng tâm.
+ronan|Ronan the Accuser|Ronan|Lee Pace|Earth-616|Kree|Vũ khí Kree, sức mạnh|Kree cực đoan tấn công Xandar bằng Power Stone.|Bị Guardians tiêu diệt.
+ego|Ego|Ego|Kurt Russell|Earth-616|Celestial|Thao túng vật chất|Cha Quill, muốn mở rộng bản thân trên nhiều hành tinh.|Bị Guardians đánh bại.
+yondu|Yondu|Yondu Udonta|Michael Rooker|Earth-616|Ravagers|Mũi tên điều khiển bằng huýt sáo|Nuôi Quill, chống lại Ego và cứu con nuôi.|Hy sinh.
+ultron|Ultron|Ultron|James Spader (giọng)|Earth-616 / các biến thể|AI|Cơ thể robot, trí tuệ|AI do Tony và Bruce tạo ra, muốn diệt nhân loại. Infinity Ultron là phiên bản khác trong What If.|Câu chuyện AI được tiếp nối trong VisionQuest.
+pietro|Quicksilver|Pietro Maximoff|Aaron Taylor-Johnson|Earth-616|Avengers|Siêu tốc độ|Anh em song sinh Wanda, đổi phe chống Ultron.|Hy sinh tại Sokovia.
+hank|Ant-Man nguyên bản|Hank Pym|Michael Douglas|Earth-616|Gia đình Pym|Hạt Pym, khoa học|Phát minh công nghệ thu nhỏ, dìu dắt Scott và giải cứu Janet.|Còn sống.
+janet|Wasp nguyên bản|Janet van Dyne|Michelle Pfeiffer|Earth-616|Gia đình Pym|Công nghệ Pym|Sống nhiều năm ở Quantum Realm, từng gặp Kang.|Còn sống.
+cassie|Stature / Cassie|Cassie Lang|Kathryn Newton|Earth-616|Gia đình Pym|Thu nhỏ, phóng to|Con Scott, phát triển thiết bị lượng tử và hỗ trợ cuộc nổi dậy chống Kang.|Doomsday xác nhận.
+ross|Red Hulk|Thaddeus Ross|William Hurt / Harrison Ford|Earth-616|Chính phủ Mỹ|Biến đổi gamma|Tướng quân đội, sau thành tổng thống và bị Sterns thao túng biến thành Red Hulk.|Bị ngăn chặn trong Brave New World.
+stern|The Leader|Samuel Sterns|Tim Blake Nelson|Earth-616|Độc lập|Trí tuệ tăng cường gamma|Bị nhiễm máu Bruce, trở thành kẻ đứng sau âm mưu Brave New World.|Cảnh báo về các thế giới khác.
+blonsky|Abomination|Emil Blonsky|Tim Roth|Earth-616|Độc lập|Biến đổi gamma|Quân nhân biến đổi thành đối thủ Hulk; sau này tìm cách sống khác.|Xuất hiện trong She-Hulk.
+zemo|Baron Zemo|Helmut Zemo|Daniel Brühl|Earth-616|Độc lập|Chiến lược, tình báo|Mất gia đình tại Sokovia và chia rẽ Avengers; hợp tác tạm thời với Sam và Bucky.|Bị giam giữ.
+wong|Wong|Wong|Benedict Wong|Earth-616|Kamar-Taj|Huyền thuật|Pháp sư bảo vệ các di vật và hỗ trợ Strange, giữ chức Sorcerer Supreme sau Blip.|Còn sống.
+ancient|Ancient One|Ancient One|Tilda Swinton|Earth-616|Kamar-Taj|Huyền thuật, Time Stone|Dìu dắt Strange, bảo vệ Trái Đất khỏi các hiểm họa huyền thuật.|Qua đời; gặp Bruce trong Time Heist.
+mordo|Baron Mordo|Karl Mordo|Chiwetel Ejiofor|Earth-616 / Earth-838|Kamar-Taj / Illuminati|Huyền thuật|Mordo chính bất đồng với Strange; bản 838 là thành viên Illuminati.|Hai phiên bản có lịch sử riêng.
+clea|Clea|Clea|Charlize Theron|Chưa xác định|Huyền thuật|Cổng không gian, phép thuật|Xuất hiện sau Multiverse of Madness và yêu cầu Strange giúp sửa Incursion.|Mục tiêu tiếp theo chưa rõ.
+america|America Chavez|America Chavez|Xochitl Gomez|Đa vũ trụ|Kamar-Taj|Cổng hình ngôi sao xuyên vũ trụ|Có năng lực di chuyển giữa thực tại; được Strange giúp làm chủ khả năng.|Học huyền thuật ở Kamar-Taj.
+sylvie|Sylvie|Sylvie Laufeydottir|Sophia Di Martino|Nhánh Loki|Độc lập / TVA|Enchantment, huyền thuật|Trốn TVA từ nhỏ, giết He Who Remains để trao tự do cho các nhánh.|Còn sống sau Loki S2.
+mobius|Mobius|Mobius M. Mobius|Owen Wilson|TVA|TVA|Kiến thức thời gian|Điều tra biến thể Loki và phát hiện đời sống trước khi bị TVA tuyển.|Rời công việc thường nhật ở cuối S2.
+hwr|He Who Remains|He Who Remains|Jonathan Majors|Cuối thời gian|TVA|Công nghệ thời gian|Biến thể đứng sau TVA nhằm ngăn chiến tranh đa vũ trụ.|Bị Sylvie giết.
+kang|Kang the Conqueror|Kang|Jonathan Majors|Quantum Realm / đa vũ trụ|Độc lập|Công nghệ vượt thời gian|Bị các biến thể lưu đày; Janet từng giúp hắn, Scott đối đầu hắn.|Số phận sau Quantumania chưa hoàn toàn rõ.
+ouroboros|O.B.|Ouroboros|Ke Huy Quan|TVA|TVA|Kỹ thuật thời gian|Kỹ sư TVA, giúp Loki và đồng đội hiểu Temporal Loom.|Còn sống.
+monica|Photon|Monica Rambeau|Teyonah Parris|Earth-616|S.W.O.R.D. / The Marvels|Năng lượng điện từ|Con Maria Rambeau, nhận năng lực khi vượt Hex. Đóng vết rách đa vũ trụ từ phía bên kia.|Mắc kẹt ở thực tại khác.
+kamala|Ms. Marvel|Kamala Khan|Iman Vellani|Earth-616|Anh hùng trẻ|Ánh sáng cứng, đột biến|Fan Captain Marvel, khám phá di sản gia đình và năng lực. Hợp tác Carol và Monica.|Tìm cách tập hợp anh hùng trẻ.
+binary|Binary|Maria Rambeau (biến thể)|Lashana Lynch|Thực tại The Marvels chưa rõ|Chưa rõ|Năng lượng vũ trụ|Biến thể Maria gặp Monica trong cảnh hậu danh đề The Marvels.|Khác Maria của Earth-616.
+agatha|Agatha Harkness|Agatha Harkness|Kathryn Hahn|Earth-616|Huyền thuật|Hấp thụ phép thuật|Phù thủy phát hiện bản chất Scarlet Witch; dẫn nhóm đi Witches' Road.|Trở thành linh hồn đồng hành Billy.
+billy|Wiccan|Billy Maximoff / William Kaplan|Joe Locke|Earth-616|Huyền thuật|Thay đổi thực tại, thần giao cách cảm|Con Wanda trong Hex; tồn tại trong cơ thể William Kaplan và tìm Tommy.|Câu chuyện tiếp nối VisionQuest.
+tommy|Speed|Tommy Maximoff / Tommy Shepherd|Jett Klyne / Ruaridh Mollica|Earth-616|Huyền thuật|Siêu tốc độ, xung điện|Con Wanda trong Hex, anh em song sinh của Billy. Trở lại trong cơ thể Tommy Shepherd.|Gặp lại Billy trong VisionQuest.
+death|Death|Rio Vidal|Aubrey Plaza|Earth-616|Thực thể vũ trụ|Quyền năng liên quan cái chết|Hiện thân Death, có quá khứ với Agatha.|Tồn tại như thực thể siêu nhiên.
+wenwu|Mandarin thật|Xu Wenwu|Tony Leung|Earth-616|Ten Rings|Thập Luân, võ thuật|Xây đế chế lâu đời; mất vợ rồi bị lừa mở cổng Ta Lo.|Hy sinh và truyền Thập Luân cho Shang-Chi.
+xialing|Xialing|Xu Xialing|Meng'er Zhang|Earth-616|Ten Rings|Võ thuật, lãnh đạo|Em Shang-Chi, xây dựng mạng lưới riêng rồi tiếp quản tổ chức cha.|Lãnh đạo Ten Rings.
+arishem|Arishem|Arishem the Judge|David Kaye (giọng)|Earth-616|Celestials|Năng lực vũ trụ|Tạo Eternals và sắp đặt quá trình Emergence.|Đánh giá hành động Eternals.
+ersi|Sersi|Sersi|Gemma Chan|Earth-616|Eternals|Biến đổi vật chất|Eternal yêu quý nhân loại, lãnh đạo nhóm ngăn Tiamut.|Bị Arishem đưa đi.
+ikaris|Ikaris|Ikaris|Richard Madden|Earth-616|Eternals|Bay, tia năng lượng|Trung thành với sứ mệnh Arishem, phản đối ngăn Emergence.|Bay vào Mặt Trời.
+malekith|Malekith|Malekith|Christopher Eccleston|Earth-616|Dark Elves|Aether, chiến đấu|Muốn dùng Reality Stone đưa vũ trụ về bóng tối.|Bị Thor đánh bại.
+talos|Talos|Talos|Ben Mendelsohn|Earth-616|Skrull|Biến hình|Lãnh đạo nhóm Skrull tị nạn; đồng minh Fury.|Hy sinh trong Secret Invasion.
+giah|G'iah|G'iah|Emilia Clarke|Earth-616|Skrull|Biến hình, năng lực Super-Skrull|Con Talos, chống Gravik và nhận năng lực tổng hợp.|Còn sống.
+gravik|Gravik|Gravik|Kingsley Ben-Adir|Earth-616|Skrull nổi loạn|Biến hình, năng lực tổng hợp|Lãnh đạo nhóm nổi loạn muốn chiếm Trái Đất.|Bị G'iah đánh bại.
+may|Aunt May|May Parker|Marisa Tomei|Earth-616|Gia đình Parker|—|Dì của Peter, giúp anh học trách nhiệm với sức mạnh.|Thiệt mạng trong No Way Home.
+vulture|Vulture|Adrian Toomes|Michael Keaton|Earth-616|Độc lập|Giáp bay Chitauri|Buôn công nghệ thu hồi từ New York, đối đầu Peter.|Bị bắt sau Homecoming; xuất hiện ở Morbius trong bối cảnh chưa rõ.
+mysterio|Mysterio|Quentin Beck|Jake Gyllenhaal|Earth-616|Độc lập|Drone, ảo ảnh|Giả danh anh hùng đa vũ trụ để chiếm công nghệ EDITH.|Thiệt mạng; video làm lộ danh tính Peter.
+peterraimi|Spider-Man (Raimi)|Peter Parker|Tobey Maguire|Earth-96283|Độc lập|Năng lực nhện, tơ hữu cơ|Trải qua các cuộc chiến với Goblin, Otto và Venom, giúp Peter MCU chữa phản diện.|Trở về thực tại của mình.
+peterwebb|Spider-Man (Webb)|Peter Parker|Andrew Garfield|Earth-120703|Độc lập|Năng lực nhện|Mất Gwen Stacy, tìm lại niềm tin khi cứu MJ trong No Way Home.|Trở về thực tại của mình.
+goblin|Green Goblin|Norman Osborn|Willem Dafoe|Earth-96283|Độc lập|Huyết thanh, tàu lượn|Nhà khoa học có nhân cách đối lập, sát hại May trong MCU trước khi được chữa trị.|Trở về thực tại gốc.
+otto|Doctor Octopus|Otto Octavius|Alfred Molina|Earth-96283|Độc lập|Tay máy|Nhà khoa học bị AI tay máy ảnh hưởng; Peter giúp khôi phục kiểm soát.|Trở về thực tại gốc.
+electro|Electro|Max Dillon|Jamie Foxx|Earth-120703|Độc lập|Điện năng|Bị tai nạn điện, sang MCU và được chữa năng lực.|Trở về thực tại gốc.
+kate|Hawkeye|Kate Bishop|Hailee Steinfeld|Earth-616|Anh hùng trẻ|Bắn cung|Thần tượng Clint, giúp anh đối đầu Kingpin và Ronin quá khứ.|Được Kamala tiếp cận.
+maya|Echo|Maya Lopez|Alaqua Cox|Earth-616|Độc lập|Chiến đấu, năng lực tổ tiên|Từng làm việc cho Fisk, tìm ra sự thật về cha và trở về quê hương.|Còn sống.
+fisk|Kingpin|Wilson Fisk|Vincent D'Onofrio|Earth-616|Tội phạm / chính trị|Sức mạnh, quyền lực|Đối thủ Daredevil, thao túng tội phạm và chính trị New York.|Tiếp tục trong Born Again.
+matt|Daredevil|Matt Murdock|Charlie Cox|Earth-616|Defenders|Giác quan tăng cường, võ thuật|Luật sư mù, bảo vệ Hell's Kitchen và đối đầu Kingpin.|Còn sống.
+frank|Punisher|Frank Castle|Jon Bernthal|Earth-616|Độc lập|Chiến đấu, chiến thuật|Cựu lính thủy đánh bộ truy tìm những kẻ gây ra cái chết gia đình.|Xuất hiện trong Born Again và Brand New Day.
+marc|Moon Knight|Marc Spector / Steven Grant|Oscar Isaac|Earth-616|Khonshu|Giáp huyền thuật, chiến đấu|Các danh tính chia sẻ một cơ thể, phục vụ Khonshu và ngăn Ammit.|Jake Lockley vẫn phục vụ Khonshu.
+khonshu|Khonshu|Khonshu|F. Murray Abraham (giọng)|Earth-616|Thần Ai Cập|Huyền thuật thần linh|Thần Mặt Trăng sử dụng Marc làm avatar.|Tiếp tục tồn tại.
+jen|She-Hulk|Jennifer Walters|Tatiana Maslany|Earth-616|Độc lập|Sức mạnh gamma|Luật sư nhận năng lực từ máu Bruce, tiếp tục nghề luật.|Còn sống.
+gorr|God Butcher|Gorr|Christian Bale|Earth-616|Độc lập|Necrosword|Mất con gái, trả thù các vị thần rồi chọn hồi sinh con.|Qua đời.
+love|Love|Love|India Rose Hemsworth|Earth-616|New Asgard|Năng lực vũ trụ chưa rõ|Con gái Gorr được Eternity hồi sinh và Thor nuôi dưỡng.|Còn sống.
+okoye|Okoye|Okoye|Danai Gurira|Earth-616|Wakanda|Võ thuật, giáp Midnight Angel|Chiến binh Wakanda trung thành với đất nước, bảo vệ gia đình hoàng gia.|Còn sống.
+killmonger|Killmonger|Erik Stevens|Michael B. Jordan|Earth-616|Wakanda|Chiến đấu, Tâm hình thảo|Đòi ngai vàng Wakanda, muốn dùng Vibranium thay đổi trật tự thế giới.|Thiệt mạng; biến thể và hình ảnh tổ tiên xuất hiện riêng.
+riri|Ironheart|Riri Williams|Dominique Thorne|Earth-616|Độc lập|Giáp tự chế, khoa học|Thiên tài trẻ tạo thiết bị phát hiện Vibranium và phát triển giáp.|Tiếp tục trong Ironheart.
+hood|The Hood|Parker Robbins|Anthony Ramos|Earth-616|Tội phạm|Áo choàng huyền thuật|Đối thủ của Riri, sở hữu sức mạnh có nguồn gốc siêu nhiên.|Diễn biến Ironheart.
+mephisto|Mephisto|Mephisto|Sacha Baron Cohen|MCU / huyền thuật|Thực thể siêu nhiên|Giao kèo, phép thuật|Thực thể được giới thiệu trong Ironheart; sức mạnh điện ảnh chưa được định lượng đầy đủ.|Vai trò Doomsday chưa xác nhận.
+val|Valentina|Valentina Allegra de Fontaine|Julia Louis-Dreyfus|Earth-616|CIA / New Avengers|Tình báo, thao túng chính trị|Tuyển các đặc vụ, đứng sau chương trình Sentry rồi công bố New Avengers.|Còn sống.
+taskmaster|Taskmaster|Antonia Dreykov|Olga Kurylenko|Earth-616|Red Room / Thunderbolts|Sao chép kỹ thuật chiến đấu|Bị Dreykov kiểm soát, được Natasha giải phóng.|Thiệt mạng trong Thunderbolts*.
+joaquin|Falcon|Joaquin Torres|Danny Ramirez|Earth-616|Avengers|Cánh bay, chiến đấu|Đồng minh Sam, tiếp nhận danh hiệu Falcon.|Doomsday xác nhận.
+sharon|Power Broker|Sharon Carter|Emily VanCamp|Earth-616|Độc lập|Tình báo, chiến đấu|Cựu đặc vụ S.H.I.E.L.D. hỗ trợ Steve rồi trở thành Power Broker.|Được ân xá, động cơ còn mở.
+watcher|The Watcher|Uatu|Jeffrey Wright (giọng)|Đa vũ trụ hoạt hình|Watchers|Quan sát thực tại|Từng thề không can thiệp nhưng tập hợp anh hùng chống Infinity Ultron.|Tồn tại ngoài các nhánh.
+carter|Captain Carter|Peggy Carter (biến thể)|Hayley Atwell|What If...? / Earth-838|Guardians / Illuminati|Huyết thanh, khiên|Peggy nhận huyết thanh thay Steve ở các thực tại khác nhau.|Không đồng nhất các biến thể; bản 838 bị Wanda giết.
+kahhori|Kahhori|Kahhori|Devery Jacobs (giọng)|What If...?|Guardians of Multiverse|Năng lượng Space Stone|Người Mohawk có năng lực sau tiếp xúc Tesseract ở thực tại thay thế.|Nhánh hoạt hình.
+reed838|Mister Fantastic (838)|Reed Richards|John Krasinski|Earth-838|Illuminati|Co giãn, khoa học|Thành viên Illuminati, cảnh báo Strange về Incursion.|Bị Wanda giết.
+xavier838|Professor X (838)|Charles Xavier|Patrick Stewart|Earth-838|Illuminati|Thần giao cách cảm|Thành viên Illuminati cố giải cứu tâm trí Wanda bản địa.|Bị Wanda giết.
+blackbolt|Black Bolt|Blackagar Boltagon|Anson Mount|Earth-838|Illuminati|Giọng nói siêu năng lượng|Thành viên Illuminati có sức mạnh từ giọng nói.|Bị Wanda giết.
+galactus|Galactus|Galactus|Ralph Ineson|Earth-828 / vũ trụ|Thực thể vũ trụ|Năng lượng vũ trụ, tiêu thụ hành tinh|Đe dọa Earth-828, quan tâm tiềm năng Franklin.|Bị đẩy khỏi Trái Đất.
+surfer|Silver Surfer|Shalla-Bal|Julia Garner|Earth-828|Sứ giả Galactus|Power Cosmic, bay|Sứ giả Galactus, có liên hệ với Fantastic Four qua Johnny.|Diễn biến First Steps.
+paradox|Mr. Paradox|Paradox|Matthew Macfadyen|TVA|TVA|Công nghệ thời gian|Muốn đẩy nhanh sự hủy diệt Earth-10005 bằng Time Ripper.|Bị TVA bắt giữ.
+cassandra|Cassandra Nova|Cassandra Nova|Emma Corrin|Void|Độc lập|Thần giao cách cảm, thao túng vật chất|Biến thể liên quan Charles Xavier, thống trị Void và muốn sử dụng Time Ripper.|Bị ngăn chặn.
+laura|X-23|Laura|Dafne Keen|Fox / Void|X-Men|Hồi phục, móng vuốt|Dị nhân trẻ được tạo bằng vật liệu di truyền Logan, trở lại trong Void.|Còn sống sau Deadpool & Wolverine.
+blade|Blade|Eric Brooks|Wesley Snipes|Marvel cũ / Void|Kháng cự Void|Năng lực bán ma cà rồng|Thợ săn ma cà rồng, tham gia nhóm kháng cự Cassandra Nova.|Xuất hiện trong Deadpool & Wolverine.
+elektra|Elektra|Elektra Natchios|Jennifer Garner|Marvel cũ / Void|Kháng cự Void|Võ thuật|Sát thủ từng xuất hiện trong Daredevil và Elektra; giúp nhóm chống Cassandra.|Xuất hiện trong Deadpool & Wolverine.
+storm|Storm|Ororo Munroe|Halle Berry / Alexandra Shipp|Fox X-Men|X-Men|Điều khiển thời tiết|Thành viên X-Men, bảo vệ trường Xavier và chiến đấu chống Sentinel.|Số phận tùy nhánh.
+rogue|Rogue|Marie|Anna Paquin|Fox X-Men|X-Men|Hấp thụ năng lực qua chạm|Được Logan bảo vệ và Magneto nhắm tới trong X-Men đầu tiên.|Số phận tùy nhánh.
+kitty|Shadowcat|Kitty Pryde|Elliot Page|Fox X-Men|X-Men|Xuyên vật thể, gửi ý thức về quá khứ|Gửi ý thức Logan về 1973 để ngăn tương lai Sentinel.|Số phận tùy nhánh.
+trask|Bolivar Trask|Bolivar Trask|Peter Dinklage|Fox X-Men|Trask Industries|Khoa học, Sentinel|Phát triển Sentinel để chống dị nhân; lựa chọn Mystique thay đổi lịch sử.|Số phận tùy nhánh.
+stryker|William Stryker|William Stryker|Brian Cox / Danny Huston / Josh Helman|Fox X-Men|Weapon X|Quân sự, thí nghiệm|Đứng sau thí nghiệm Weapon X và âm mưu chống dị nhân.|Nhiều phiên bản theo nhánh.
+sabretooth|Sabretooth|Victor Creed|Liev Schreiber / Tyler Mane|Fox X-Men|Độc lập|Hồi phục, móng vuốt|Có liên hệ quá khứ với Logan, thể hiện khác nhau trong Origins và X-Men.|Tính liên tục không hoàn toàn thống nhất.
+shaw|Sebastian Shaw|Sebastian Shaw|Kevin Bacon|Fox X-Men|Hellfire Club|Hấp thụ năng lượng|Muốn kích động chiến tranh hạt nhân trong First Class.|Bị Erik giết.
+quicksilver|Quicksilver (Fox)|Peter Maximoff|Evan Peters|Fox X-Men|X-Men|Siêu tốc độ|Giúp Logan giải cứu Erik năm 1973 và bảo vệ học viên khỏi vụ nổ.|Khác Pietro MCU.
+apocalypse|Apocalypse|En Sabah Nur|Oscar Isaac|Fox X-Men|Four Horsemen|Nhiều năng lực dị nhân|Dị nhân cổ đại muốn thống trị thế giới và chiếm năng lực Charles.|Bị X-Men đánh bại.
+deadpoolorig|Weapon XI|Wade Wilson (Origins)|Ryan Reynolds|Fox / dòng gốc|Weapon X|Năng lực dị nhân tổng hợp|Phiên bản Wade bị Weapon X biến đổi, không phải Wade của Deadpool 2016.|Dòng gốc bị thay đổi.
+colossus|Colossus|Piotr Rasputin|Stefan Kapičić (giọng)|Fox / Deadpool|X-Men|Cơ thể kim loại|Cố thuyết phục Wade hành động như anh hùng.|Còn sống trong nhánh Deadpool.
+negasonic|Negasonic Teenage Warhead|Ellie Phimister|Brianna Hildebrand|Fox / Deadpool|X-Men|Bộc phát năng lượng|Dị nhân trẻ hợp tác với Colossus và Wade.|Còn sống.
+vanessa|Vanessa|Vanessa Carlysle|Morena Baccarin|Earth-10005|Độc lập|—|Người yêu Wade, cái chết và việc sửa lịch sử thúc đẩy Deadpool 2.|Còn sống sau thay đổi thời gian.
+cable|Cable|Nathan Summers|Josh Brolin|Fox / Deadpool|X-Force|Công nghệ thời gian, chiến đấu|Từ tương lai quay lại ngăn Russell, sau đó cứu Wade.|Còn sống.
+domino|Domino|Neena Thurman|Zazie Beetz|Fox / Deadpool|X-Force|May mắn siêu nhiên|Thành viên X-Force, năng lực làm xác suất có lợi cho cô.|Còn sống.
+magik|Magik|Illyana Rasputin|Anya Taylor-Joy|Fox / New Mutants|New Mutants|Dịch chuyển, Soulsword|Dị nhân trẻ có khả năng tới Limbo, giúp nhóm thoát cơ sở giam giữ.|Còn sống.
+danielle|Mirage|Danielle Moonstar|Blu Hunt|Fox / New Mutants|New Mutants|Hiện thực hóa nỗi sợ|Năng lực tạo biểu hiện nỗi sợ làm bùng phát xung đột trong cơ sở.|Còn sống.
+jack|Werewolf by Night|Jack Russell|Gael García Bernal|Earth-616|Siêu nhiên|Biến thành người sói|Tham gia cuộc săn để cứu Man-Thing, hợp tác Elsa.|Còn sống.
+elsa|Elsa Bloodstone|Elsa Bloodstone|Laura Donnelly|Earth-616|Siêu nhiên|Chiến đấu, Bloodstone|Con gái gia tộc săn quái vật, giành bảo vật và giúp Jack.|Còn sống.
+evolutionary|High Evolutionary|High Evolutionary|Chukwudi Iwuji|Earth-616|Độc lập|Khoa học di truyền|Thực hiện thí nghiệm tạo Rocket và nhiều sinh vật; bị Guardians đánh bại.|Bị đánh bại.
+simon|Wonder Man|Simon Williams|Yahya Abdul-Mateen II|Earth-616|Độc lập|Siêu sức mạnh, năng lượng ion, bay|Diễn viên có năng lực siêu nhiên tìm cơ hội ở Hollywood và kết bạn với Trevor Slattery.|Vai trò Doomsday chưa xác nhận.
+jeanmcu|Jean Grey (MCU)|Jean Grey|Sadie Sink|Earth-616|Dị nhân|Thần giao cách cảm, điều khiển vật thể|Tìm chị gái Sara trong Spider-Man: Brand New Day và đụng độ Damage Control.|Tuyến nhân vật MCU bắt đầu ở Brand New Day.
+namora|Namora|Namora|Mabel Cadena|Earth-616|Talokan|Sức mạnh, chiến đấu dưới nước|Chiến binh Talokan trung thành với Namor, bảo vệ đất nước trước các mối đe dọa.|Doomsday xác nhận.
